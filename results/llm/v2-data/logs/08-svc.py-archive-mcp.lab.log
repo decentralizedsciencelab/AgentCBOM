@@ -1,0 +1,104 @@
+Unhandled exception in client_connected_cb
+transport: <asyncio.sslproto._SSLProtocolTransport object at 0x7f86533688f0>
+Traceback (most recent call last):
+  File "/home/claude/agentcbom/testbed/svc.py", line 273, in handle
+    await asyncio.gather(pipe(reader, bw), pipe(br, writer))
+  File "/home/claude/agentcbom/testbed/svc.py", line 255, in pipe
+    data = await r.read(65536)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 740, in read
+    await self._wait_for_data('read')
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 554, in _wait_for_data
+    await self._waiter
+TimeoutError: SSL shutdown timed out
+Unhandled exception in client_connected_cb
+transport: <asyncio.sslproto._SSLProtocolTransport object at 0x7f86533422b0>
+Traceback (most recent call last):
+  File "/home/claude/agentcbom/testbed/svc.py", line 273, in handle
+    await asyncio.gather(pipe(reader, bw), pipe(br, writer))
+  File "/home/claude/agentcbom/testbed/svc.py", line 255, in pipe
+    data = await r.read(65536)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 740, in read
+    await self._wait_for_data('read')
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 554, in _wait_for_data
+    await self._waiter
+TimeoutError: SSL shutdown timed out
+Unhandled exception in client_connected_cb
+transport: <asyncio.sslproto._SSLProtocolTransport object at 0x7f86533b0ad0>
+Traceback (most recent call last):
+  File "/home/claude/agentcbom/testbed/svc.py", line 273, in handle
+    await asyncio.gather(pipe(reader, bw), pipe(br, writer))
+  File "/home/claude/agentcbom/testbed/svc.py", line 255, in pipe
+    data = await r.read(65536)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 740, in read
+    await self._wait_for_data('read')
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 554, in _wait_for_data
+    await self._waiter
+TimeoutError: SSL shutdown timed out
+Unhandled exception in client_connected_cb
+transport: <asyncio.sslproto._SSLProtocolTransport object at 0x7f865335ec40>
+Traceback (most recent call last):
+  File "/home/claude/agentcbom/testbed/svc.py", line 273, in handle
+    await asyncio.gather(pipe(reader, bw), pipe(br, writer))
+  File "/home/claude/agentcbom/testbed/svc.py", line 255, in pipe
+    data = await r.read(65536)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 740, in read
+    await self._wait_for_data('read')
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 554, in _wait_for_data
+    await self._waiter
+TimeoutError: SSL shutdown timed out
+Unhandled exception in client_connected_cb
+transport: <asyncio.sslproto._SSLProtocolTransport object at 0x7f86533557f0>
+Traceback (most recent call last):
+  File "/home/claude/agentcbom/testbed/svc.py", line 273, in handle
+    await asyncio.gather(pipe(reader, bw), pipe(br, writer))
+  File "/home/claude/agentcbom/testbed/svc.py", line 255, in pipe
+    data = await r.read(65536)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 740, in read
+    await self._wait_for_data('read')
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 554, in _wait_for_data
+    await self._waiter
+TimeoutError: SSL shutdown timed out
+Unhandled exception in client_connected_cb
+transport: <asyncio.sslproto._SSLProtocolTransport object at 0x7f8653372360>
+Traceback (most recent call last):
+  File "/home/claude/agentcbom/testbed/svc.py", line 273, in handle
+    await asyncio.gather(pipe(reader, bw), pipe(br, writer))
+  File "/home/claude/agentcbom/testbed/svc.py", line 255, in pipe
+    data = await r.read(65536)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 740, in read
+    await self._wait_for_data('read')
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 554, in _wait_for_data
+    await self._waiter
+TimeoutError: SSL shutdown timed out
+Unhandled exception in client_connected_cb
+transport: <asyncio.sslproto._SSLProtocolTransport object at 0x7f86533d9450>
+Traceback (most recent call last):
+  File "/home/claude/agentcbom/testbed/svc.py", line 273, in handle
+    await asyncio.gather(pipe(reader, bw), pipe(br, writer))
+  File "/home/claude/agentcbom/testbed/svc.py", line 255, in pipe
+    data = await r.read(65536)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 740, in read
+    await self._wait_for_data('read')
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 554, in _wait_for_data
+    await self._waiter
+TimeoutError: SSL shutdown timed out
+Unhandled exception in client_connected_cb
+transport: <asyncio.sslproto._SSLProtocolTransport object at 0x7f865323b020>
+Traceback (most recent call last):
+  File "/home/claude/agentcbom/testbed/svc.py", line 273, in handle
+    await asyncio.gather(pipe(reader, bw), pipe(br, writer))
+  File "/home/claude/agentcbom/testbed/svc.py", line 255, in pipe
+    data = await r.read(65536)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 740, in read
+    await self._wait_for_data('read')
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 554, in _wait_for_data
+    await self._waiter
+TimeoutError: SSL shutdown timed out

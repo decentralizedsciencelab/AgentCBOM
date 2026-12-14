@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it as below."
+title: "AgentCBOM: artifact for execution-aware cryptography bills of materials in agentic AI communications"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: "Apache-2.0"
+repository-code: "https://github.com/decentralizedsciencelab/AgentCBOM"
+authors:
+  - family-names: Parizi
+    given-names: "Reza M."
+    affiliation: Kennesaw State University
+  - family-names: Mothukuri
+    given-names: Viraaji
+    affiliation: Kennesaw State University

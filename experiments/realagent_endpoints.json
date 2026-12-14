@@ -1,0 +1,14 @@
+{
+ "note": "Fixed public endpoints of the real-framework-agent experiment. 'probed' is the group one handshake negotiated on 2026-12-07 with the agent's offer (*X25519MLKEM768:*X25519:secp256r1:MLKEM768), see experiments/realagent_probe.py; it documents the intended mix only. Ground truth is taken per connection during the run (experiments/realagent_public_gt.py). Each fetch is one unauthenticated GET of the listed path.",
+ "user_agent": "generic-http-client/1.0",
+ "min_interval_s_per_host": 5.0,
+ "endpoints": {
+  "example.com":       {"listen": "127.0.3.1", "path": "/",           "probed": "X25519MLKEM768"},
+  "www.python.org":    {"listen": "127.0.3.2", "path": "/robots.txt", "probed": "X25519MLKEM768"},
+  "www.debian.org":    {"listen": "127.0.3.3", "path": "/robots.txt", "probed": "X25519MLKEM768"},
+  "www.ietf.org":      {"listen": "127.0.3.4", "path": "/robots.txt", "probed": "X25519MLKEM768"},
+  "www.wikipedia.org": {"listen": "127.0.3.5", "path": "/robots.txt", "probed": "x25519"},
+  "github.com":        {"listen": "127.0.3.6", "path": "/robots.txt", "probed": "x25519"},
+  "www.gnu.org":       {"listen": "127.0.3.7", "path": "/robots.txt", "probed": "x25519"}
+ }
+}

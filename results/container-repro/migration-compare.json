@@ -1,0 +1,154 @@
+[
+ {
+  "run": "drain-s1",
+  "where": "container",
+  "executions": 858,
+  "phases": {
+   "P1": [
+    145,
+    145,
+    {
+     "configuration": 0,
+     "endpoint-scan": 0,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    }
+   ],
+   "P3": [
+    144,
+    72,
+    {
+     "configuration": 72,
+     "endpoint-scan": 68,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    }
+   ],
+   "P4": [
+    143,
+    1,
+    {
+     "configuration": 1,
+     "endpoint-scan": 1,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    }
+   ]
+  },
+  "exposure_ends_s": 15.11,
+  "agentcbom_confirms_s": 15.11,
+  "residual_s": {
+   "translate.internal": 15.11,
+   "weather.lab": 0.0
+  }
+ },
+ {
+  "run": "drain-s1",
+  "where": "reported",
+  "executions": 862,
+  "phases": {
+   "P1": [
+    145,
+    145,
+    {
+     "configuration": 0,
+     "endpoint-scan": 0,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    }
+   ],
+   "P3": [
+    144,
+    74,
+    {
+     "configuration": 74,
+     "endpoint-scan": 70,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    }
+   ],
+   "P4": [
+    145,
+    1,
+    {
+     "configuration": 1,
+     "endpoint-scan": 1,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    }
+   ]
+  },
+  "exposure_ends_s": 15.04,
+  "agentcbom_confirms_s": 15.04,
+  "residual_s": {
+   "translate.internal": 15.04,
+   "weather.lab": 0.25
+  }
+ },
+ {
+  "run": "nodrain-s1",
+  "where": "container",
+  "executions": 858,
+  "phases": {
+   "P1": [
+    145,
+    145,
+    {
+     "configuration": 0,
+     "endpoint-scan": 0,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    }
+   ],
+   "P3": [
+    287,
+    144,
+    {
+     "configuration": 144,
+     "endpoint-scan": 142,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    }
+   ]
+  },
+  "exposure_ends_s": 29.91,
+  "agentcbom_confirms_s": 29.91,
+  "residual_s": {
+   "translate.internal": 29.9,
+   "weather.lab": 0.0
+  }
+ },
+ {
+  "run": "nodrain-s1",
+  "where": "reported",
+  "executions": 860,
+  "phases": {
+   "P1": [
+    145,
+    145,
+    {
+     "configuration": 0,
+     "endpoint-scan": 0,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    }
+   ],
+   "P3": [
+    288,
+    155,
+    {
+     "configuration": 155,
+     "endpoint-scan": 150,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    }
+   ]
+  },
+  "exposure_ends_s": 29.97,
+  "agentcbom_confirms_s": 29.97,
+  "residual_s": {
+   "translate.internal": 29.97,
+   "weather.lab": 1.93
+  }
+ }
+]

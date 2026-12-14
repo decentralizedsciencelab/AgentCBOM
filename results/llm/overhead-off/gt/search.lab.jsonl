@@ -1,0 +1,5 @@
+{"ev":"conn","host":"search.lab","conn":"127.0.0.10:34085->127.0.1.3:8443","t":1796158647.30571,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"X25519MLKEM768","resumed":false}
+{"ev":"req","host":"search.lab","conn":"127.0.0.10:34085->127.0.1.3:8443","t":1796158647.3059587,"path":"/search","gt_exec":"L07-0003","gt_call":"L07-0003:1.0","via":null,"status":200}
+{"ev":"req","host":"search.lab","conn":"127.0.0.10:34085->127.0.1.3:8443","t":1796158705.6979969,"path":"/search","gt_exec":"L07-0015","gt_call":"L07-0015:1.0","via":null,"status":200}
+{"ev":"req","host":"search.lab","conn":"127.0.0.10:34085->127.0.1.3:8443","t":1796158764.3957767,"path":"/search","gt_exec":"L07-0027","gt_call":"L07-0027:1.0","via":null,"status":200}
+{"ev":"close","host":"search.lab","conn":"127.0.0.10:34085->127.0.1.3:8443","t":1796158807.2205744}

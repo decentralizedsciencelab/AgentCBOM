@@ -1,0 +1,24 @@
+{
+ "search.lab": {
+  "handshakes": 51,
+  "client_resumed": 50,
+  "sensor_resumed_agree": 51,
+  "group_visible_on_resumed": 50,
+  "groups": [
+   "X25519MLKEM768"
+  ],
+  "class_full_handshake": "hybrid-pq",
+  "agentcbom_class_resumed": "hybrid-pq"
+ },
+ "weather.lab": {
+  "handshakes": 51,
+  "client_resumed": 50,
+  "sensor_resumed_agree": 51,
+  "group_visible_on_resumed": 50,
+  "groups": [
+   "x25519"
+  ],
+  "class_full_handshake": "classical-qv",
+  "agentcbom_class_resumed": "unknown (resumed with classical (EC)DHE; depends on unlinked original session)"
+ }
+}

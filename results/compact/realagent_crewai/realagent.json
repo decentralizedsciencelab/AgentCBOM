@@ -1,0 +1,2257 @@
+{
+ "runs": [
+  "main-s1",
+  "main-s2",
+  "main-s3",
+  "main-s4",
+  "main-s5"
+ ],
+ "executions": 600,
+ "oracle_labels": {
+  "pq": 278,
+  "exposed": 322
+ },
+ "attribution": {
+  "AgentCBOM": {
+   "first_hop": {
+    "tp": 2379,
+    "pred": 2403,
+    "gt": 2379,
+    "precision": 0.99,
+    "recall": 1.0,
+    "f1": 0.995,
+    "f1_ci95_bootstrap": [
+     0.9928,
+     0.9968
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.995,
+     "sd": 0.0009,
+     "ci95_t": [
+      0.9939,
+      0.9961
+     ],
+     "min": 0.9937,
+     "n": 5
+    }
+   },
+   "first_hop_testbed": {
+    "tp": 2260,
+    "pred": 2284,
+    "gt": 2260,
+    "precision": 0.9895,
+    "recall": 1.0,
+    "f1": 0.9947,
+    "f1_ci95_bootstrap": [
+     0.9925,
+     0.9968
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.9947,
+     "sd": 0.0009,
+     "ci95_t": [
+      0.9936,
+      0.9958
+     ],
+     "min": 0.9934,
+     "n": 5
+    }
+   },
+   "first_hop_public": {
+    "tp": 119,
+    "pred": 119,
+    "gt": 119,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 89,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "downstream": {
+    "tp": 412,
+    "pred": 412,
+    "gt": 412,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 220,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "downstream_subagent": {
+    "tp": 343,
+    "pred": 343,
+    "gt": 343,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 161,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "downstream_proxy": {
+    "tp": 69,
+    "pred": 69,
+    "gt": 69,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 69,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "all": {
+    "tp": 2791,
+    "pred": 2815,
+    "gt": 2791,
+    "precision": 0.9915,
+    "recall": 1.0,
+    "f1": 0.9957,
+    "f1_ci95_bootstrap": [
+     0.994,
+     0.9973
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.9957,
+     "sd": 0.0007,
+     "ci95_t": [
+      0.9948,
+      0.9966
+     ],
+     "min": 0.9946,
+     "n": 5
+    }
+   }
+  },
+  "B4b-otel-tls": {
+   "first_hop": {
+    "tp": 2307,
+    "pred": 2331,
+    "gt": 2379,
+    "precision": 0.9897,
+    "recall": 0.9697,
+    "f1": 0.9796,
+    "f1_ci95_bootstrap": [
+     0.9754,
+     0.9837
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.9796,
+     "sd": 0.0025,
+     "ci95_t": [
+      0.9766,
+      0.9827
+     ],
+     "min": 0.9778,
+     "n": 5
+    }
+   },
+   "first_hop_testbed": {
+    "tp": 2188,
+    "pred": 2212,
+    "gt": 2260,
+    "precision": 0.9892,
+    "recall": 0.9681,
+    "f1": 0.9785,
+    "f1_ci95_bootstrap": [
+     0.9743,
+     0.9826
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.9785,
+     "sd": 0.0027,
+     "ci95_t": [
+      0.9752,
+      0.9819
+     ],
+     "min": 0.9765,
+     "n": 5
+    }
+   },
+   "first_hop_public": {
+    "tp": 119,
+    "pred": 119,
+    "gt": 119,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 89,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "downstream": {
+    "tp": 412,
+    "pred": 412,
+    "gt": 412,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 220,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "downstream_subagent": {
+    "tp": 343,
+    "pred": 343,
+    "gt": 343,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 161,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "downstream_proxy": {
+    "tp": 69,
+    "pred": 69,
+    "gt": 69,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 69,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "all": {
+    "tp": 2719,
+    "pred": 2743,
+    "gt": 2791,
+    "precision": 0.9913,
+    "recall": 0.9742,
+    "f1": 0.9827,
+    "f1_ci95_bootstrap": [
+     0.9789,
+     0.986
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.9827,
+     "sd": 0.0021,
+     "ci95_t": [
+      0.98,
+      0.9853
+     ],
+     "min": 0.9811,
+     "n": 5
+    }
+   }
+  },
+  "A1-first-hop": {
+   "first_hop": {
+    "tp": 2379,
+    "pred": 2403,
+    "gt": 2379,
+    "precision": 0.99,
+    "recall": 1.0,
+    "f1": 0.995,
+    "f1_ci95_bootstrap": [
+     0.9929,
+     0.9969
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.995,
+     "sd": 0.0009,
+     "ci95_t": [
+      0.9939,
+      0.9961
+     ],
+     "min": 0.9937,
+     "n": 5
+    }
+   },
+   "first_hop_testbed": {
+    "tp": 2260,
+    "pred": 2284,
+    "gt": 2260,
+    "precision": 0.9895,
+    "recall": 1.0,
+    "f1": 0.9947,
+    "f1_ci95_bootstrap": [
+     0.9925,
+     0.9969
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.9947,
+     "sd": 0.0009,
+     "ci95_t": [
+      0.9936,
+      0.9958
+     ],
+     "min": 0.9934,
+     "n": 5
+    }
+   },
+   "first_hop_public": {
+    "tp": 119,
+    "pred": 119,
+    "gt": 119,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 89,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "downstream": {
+    "tp": 0,
+    "pred": 0,
+    "gt": 412,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci95_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "executions_with_pairs": 220,
+    "over_seeds": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "ci95_t": [
+      0.0,
+      0.0
+     ],
+     "min": 0.0,
+     "n": 5
+    }
+   },
+   "downstream_subagent": {
+    "tp": 0,
+    "pred": 0,
+    "gt": 343,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci95_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "executions_with_pairs": 161,
+    "over_seeds": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "ci95_t": [
+      0.0,
+      0.0
+     ],
+     "min": 0.0,
+     "n": 5
+    }
+   },
+   "downstream_proxy": {
+    "tp": 0,
+    "pred": 0,
+    "gt": 69,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci95_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "executions_with_pairs": 69,
+    "over_seeds": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "ci95_t": [
+      0.0,
+      0.0
+     ],
+     "min": 0.0,
+     "n": 5
+    }
+   },
+   "all": {
+    "tp": 2379,
+    "pred": 2403,
+    "gt": 2791,
+    "precision": 0.99,
+    "recall": 0.8524,
+    "f1": 0.9161,
+    "f1_ci95_bootstrap": [
+     0.9073,
+     0.9245
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.9161,
+     "sd": 0.0016,
+     "ci95_t": [
+      0.914,
+      0.9181
+     ],
+     "min": 0.9135,
+     "n": 5
+    }
+   }
+  },
+  "A3-no-sensor": {
+   "first_hop": {
+    "tp": 2307,
+    "pred": 2331,
+    "gt": 2379,
+    "precision": 0.9897,
+    "recall": 0.9697,
+    "f1": 0.9796,
+    "f1_ci95_bootstrap": [
+     0.9755,
+     0.9835
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.9796,
+     "sd": 0.0025,
+     "ci95_t": [
+      0.9766,
+      0.9827
+     ],
+     "min": 0.9778,
+     "n": 5
+    }
+   },
+   "first_hop_testbed": {
+    "tp": 2188,
+    "pred": 2212,
+    "gt": 2260,
+    "precision": 0.9892,
+    "recall": 0.9681,
+    "f1": 0.9785,
+    "f1_ci95_bootstrap": [
+     0.9743,
+     0.9828
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.9785,
+     "sd": 0.0027,
+     "ci95_t": [
+      0.9752,
+      0.9819
+     ],
+     "min": 0.9765,
+     "n": 5
+    }
+   },
+   "first_hop_public": {
+    "tp": 119,
+    "pred": 119,
+    "gt": 119,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 89,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "downstream": {
+    "tp": 412,
+    "pred": 412,
+    "gt": 412,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 220,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "downstream_subagent": {
+    "tp": 343,
+    "pred": 343,
+    "gt": 343,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 161,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "downstream_proxy": {
+    "tp": 69,
+    "pred": 69,
+    "gt": 69,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 69,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "all": {
+    "tp": 2719,
+    "pred": 2743,
+    "gt": 2791,
+    "precision": 0.9913,
+    "recall": 0.9742,
+    "f1": 0.9827,
+    "f1_ci95_bootstrap": [
+     0.9792,
+     0.986
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.9827,
+     "sd": 0.0021,
+     "ci95_t": [
+      0.98,
+      0.9853
+     ],
+     "min": 0.9811,
+     "n": 5
+    }
+   }
+  },
+  "B3": {
+   "first_hop": {
+    "tp": 1012,
+    "pred": 3055,
+    "gt": 2379,
+    "precision": 0.3313,
+    "recall": 0.4254,
+    "f1": 0.3725,
+    "f1_ci95_bootstrap": [
+     0.3542,
+     0.3909
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.3725,
+     "sd": 0.0107,
+     "ci95_t": [
+      0.3592,
+      0.3858
+     ],
+     "min": 0.3615,
+     "n": 5
+    }
+   },
+   "first_hop_testbed": {
+    "tp": 893,
+    "pred": 2936,
+    "gt": 2260,
+    "precision": 0.3042,
+    "recall": 0.3951,
+    "f1": 0.3437,
+    "f1_ci95_bootstrap": [
+     0.3251,
+     0.3623
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.3438,
+     "sd": 0.0142,
+     "ci95_t": [
+      0.3261,
+      0.3614
+     ],
+     "min": 0.3277,
+     "n": 5
+    }
+   },
+   "first_hop_public": {
+    "tp": 119,
+    "pred": 119,
+    "gt": 119,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 89,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "downstream": {
+    "tp": 0,
+    "pred": 0,
+    "gt": 412,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci95_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "executions_with_pairs": 220,
+    "over_seeds": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "ci95_t": [
+      0.0,
+      0.0
+     ],
+     "min": 0.0,
+     "n": 5
+    }
+   },
+   "downstream_subagent": {
+    "tp": 0,
+    "pred": 0,
+    "gt": 343,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci95_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "executions_with_pairs": 161,
+    "over_seeds": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "ci95_t": [
+      0.0,
+      0.0
+     ],
+     "min": 0.0,
+     "n": 5
+    }
+   },
+   "downstream_proxy": {
+    "tp": 0,
+    "pred": 0,
+    "gt": 69,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "f1_ci95_bootstrap": [
+     0.0,
+     0.0
+    ],
+    "executions_with_pairs": 69,
+    "over_seeds": {
+     "mean": 0.0,
+     "sd": 0.0,
+     "ci95_t": [
+      0.0,
+      0.0
+     ],
+     "min": 0.0,
+     "n": 5
+    }
+   },
+   "all": {
+    "tp": 1012,
+    "pred": 3055,
+    "gt": 2791,
+    "precision": 0.3313,
+    "recall": 0.3626,
+    "f1": 0.3462,
+    "f1_ci95_bootstrap": [
+     0.3302,
+     0.3631
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.3463,
+     "sd": 0.0104,
+     "ci95_t": [
+      0.3333,
+      0.3592
+     ],
+     "min": 0.3361,
+     "n": 5
+    }
+   }
+  },
+  "B3+": {
+   "first_hop": {
+    "tp": 1012,
+    "pred": 3055,
+    "gt": 2379,
+    "precision": 0.3313,
+    "recall": 0.4254,
+    "f1": 0.3725,
+    "f1_ci95_bootstrap": [
+     0.3537,
+     0.3911
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.3725,
+     "sd": 0.0107,
+     "ci95_t": [
+      0.3592,
+      0.3858
+     ],
+     "min": 0.3615,
+     "n": 5
+    }
+   },
+   "first_hop_testbed": {
+    "tp": 893,
+    "pred": 2936,
+    "gt": 2260,
+    "precision": 0.3042,
+    "recall": 0.3951,
+    "f1": 0.3437,
+    "f1_ci95_bootstrap": [
+     0.3255,
+     0.3619
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.3438,
+     "sd": 0.0142,
+     "ci95_t": [
+      0.3261,
+      0.3614
+     ],
+     "min": 0.3277,
+     "n": 5
+    }
+   },
+   "first_hop_public": {
+    "tp": 119,
+    "pred": 119,
+    "gt": 119,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 89,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "downstream": {
+    "tp": 412,
+    "pred": 581,
+    "gt": 412,
+    "precision": 0.7091,
+    "recall": 1.0,
+    "f1": 0.8298,
+    "f1_ci95_bootstrap": [
+     0.8048,
+     0.8534
+    ],
+    "executions_with_pairs": 220,
+    "over_seeds": {
+     "mean": 0.8322,
+     "sd": 0.0427,
+     "ci95_t": [
+      0.7792,
+      0.8852
+     ],
+     "min": 0.7778,
+     "n": 5
+    }
+   },
+   "downstream_subagent": {
+    "tp": 343,
+    "pred": 512,
+    "gt": 343,
+    "precision": 0.6699,
+    "recall": 1.0,
+    "f1": 0.8023,
+    "f1_ci95_bootstrap": [
+     0.776,
+     0.8304
+    ],
+    "executions_with_pairs": 161,
+    "over_seeds": {
+     "mean": 0.8052,
+     "sd": 0.0488,
+     "ci95_t": [
+      0.7446,
+      0.8658
+     ],
+     "min": 0.7391,
+     "n": 5
+    }
+   },
+   "downstream_proxy": {
+    "tp": 69,
+    "pred": 69,
+    "gt": 69,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "f1_ci95_bootstrap": [
+     1.0,
+     1.0
+    ],
+    "executions_with_pairs": 69,
+    "over_seeds": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "ci95_t": [
+      1.0,
+      1.0
+     ],
+     "min": 1.0,
+     "n": 5
+    }
+   },
+   "all": {
+    "tp": 1424,
+    "pred": 3636,
+    "gt": 2791,
+    "precision": 0.3916,
+    "recall": 0.5102,
+    "f1": 0.4431,
+    "f1_ci95_bootstrap": [
+     0.426,
+     0.4598
+    ],
+    "executions_with_pairs": 600,
+    "over_seeds": {
+     "mean": 0.4433,
+     "sd": 0.0118,
+     "ci95_t": [
+      0.4287,
+      0.458
+     ],
+     "min": 0.4292,
+     "n": 5
+    }
+   }
+  }
+ },
+ "labels": {
+  "AgentCBOM": {
+   "confusion": {
+    "pq->pq-boundary-complete": 229,
+    "exposed->exposed": 322,
+    "pq->pq-observed": 38,
+    "pq->unverified": 11
+   },
+   "false_pq_claims": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ],
+    "upper95_one_sided_exact": 0.005
+   },
+   "pq_claims": 267,
+   "false_ready_claims": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ],
+    "upper95_one_sided_exact": 0.005
+   },
+   "ready_claims": 229,
+   "exposure_recall": {
+    "k": 322,
+    "n": 322,
+    "rate": 1.0,
+    "ci95": [
+     0.9882,
+     1.0
+    ]
+   },
+   "exposure_precision": {
+    "k": 322,
+    "n": 322,
+    "rate": 1.0,
+    "ci95": [
+     0.9882,
+     1.0
+    ]
+   },
+   "unverified": {
+    "k": 11,
+    "n": 600,
+    "rate": 0.0183,
+    "ci95": [
+     0.0103,
+     0.0325
+    ]
+   }
+  },
+  "B4b-otel-tls": {
+   "confusion": {
+    "pq->pq-observed": 276,
+    "exposed->exposed": 286,
+    "exposed->pq-observed": 36,
+    "pq->unverified": 2
+   },
+   "false_pq_claims": {
+    "k": 36,
+    "n": 600,
+    "rate": 0.06,
+    "ci95": [
+     0.0437,
+     0.0819
+    ]
+   },
+   "pq_claims": 312,
+   "false_ready_claims": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ],
+    "upper95_one_sided_exact": 0.005
+   },
+   "ready_claims": 0,
+   "exposure_recall": {
+    "k": 286,
+    "n": 322,
+    "rate": 0.8882,
+    "ci95": [
+     0.8491,
+     0.9181
+    ]
+   },
+   "exposure_precision": {
+    "k": 286,
+    "n": 286,
+    "rate": 1.0,
+    "ci95": [
+     0.9867,
+     1.0
+    ]
+   },
+   "unverified": {
+    "k": 2,
+    "n": 600,
+    "rate": 0.0033,
+    "ci95": [
+     0.0009,
+     0.0121
+    ]
+   }
+  },
+  "A1-first-hop": {
+   "confusion": {
+    "pq->pq-boundary-complete": 125,
+    "exposed->exposed": 269,
+    "pq->unverified": 116,
+    "exposed->unverified": 53,
+    "pq->pq-observed": 37
+   },
+   "false_pq_claims": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ],
+    "upper95_one_sided_exact": 0.005
+   },
+   "pq_claims": 162,
+   "false_ready_claims": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ],
+    "upper95_one_sided_exact": 0.005
+   },
+   "ready_claims": 125,
+   "exposure_recall": {
+    "k": 269,
+    "n": 322,
+    "rate": 0.8354,
+    "ci95": [
+     0.791,
+     0.8719
+    ]
+   },
+   "exposure_precision": {
+    "k": 269,
+    "n": 269,
+    "rate": 1.0,
+    "ci95": [
+     0.9859,
+     1.0
+    ]
+   },
+   "unverified": {
+    "k": 169,
+    "n": 600,
+    "rate": 0.2817,
+    "ci95": [
+     0.2472,
+     0.319
+    ]
+   }
+  },
+  "A3-no-sensor": {
+   "confusion": {
+    "pq->pq-boundary-complete": 227,
+    "exposed->exposed": 286,
+    "pq->pq-observed": 38,
+    "exposed->unverified": 36,
+    "pq->unverified": 13
+   },
+   "false_pq_claims": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ],
+    "upper95_one_sided_exact": 0.005
+   },
+   "pq_claims": 265,
+   "false_ready_claims": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ],
+    "upper95_one_sided_exact": 0.005
+   },
+   "ready_claims": 227,
+   "exposure_recall": {
+    "k": 286,
+    "n": 322,
+    "rate": 0.8882,
+    "ci95": [
+     0.8491,
+     0.9181
+    ]
+   },
+   "exposure_precision": {
+    "k": 286,
+    "n": 286,
+    "rate": 1.0,
+    "ci95": [
+     0.9867,
+     1.0
+    ]
+   },
+   "unverified": {
+    "k": 49,
+    "n": 600,
+    "rate": 0.0817,
+    "ci95": [
+     0.0623,
+     0.1063
+    ]
+   }
+  },
+  "B3": {
+   "confusion": {
+    "pq->pq-observed": 169,
+    "exposed->exposed": 269,
+    "pq->unverified": 109,
+    "exposed->unverified": 53
+   },
+   "false_pq_claims": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ],
+    "upper95_one_sided_exact": 0.005
+   },
+   "pq_claims": 169,
+   "false_ready_claims": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ],
+    "upper95_one_sided_exact": 0.005
+   },
+   "ready_claims": 0,
+   "exposure_recall": {
+    "k": 269,
+    "n": 322,
+    "rate": 0.8354,
+    "ci95": [
+     0.791,
+     0.8719
+    ]
+   },
+   "exposure_precision": {
+    "k": 269,
+    "n": 269,
+    "rate": 1.0,
+    "ci95": [
+     0.9859,
+     1.0
+    ]
+   },
+   "unverified": {
+    "k": 162,
+    "n": 600,
+    "rate": 0.27,
+    "ci95": [
+     0.236,
+     0.3069
+    ]
+   }
+  },
+  "B3+": {
+   "confusion": {
+    "pq->pq-observed": 260,
+    "exposed->exposed": 322,
+    "pq->exposed": 14,
+    "pq->unverified": 4
+   },
+   "false_pq_claims": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ],
+    "upper95_one_sided_exact": 0.005
+   },
+   "pq_claims": 260,
+   "false_ready_claims": {
+    "k": 0,
+    "n": 600,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0064
+    ],
+    "upper95_one_sided_exact": 0.005
+   },
+   "ready_claims": 0,
+   "exposure_recall": {
+    "k": 322,
+    "n": 322,
+    "rate": 1.0,
+    "ci95": [
+     0.9882,
+     1.0
+    ]
+   },
+   "exposure_precision": {
+    "k": 322,
+    "n": 336,
+    "rate": 0.9583,
+    "ci95": [
+     0.9313,
+     0.975
+    ]
+   },
+   "unverified": {
+    "k": 4,
+    "n": 600,
+    "rate": 0.0067,
+    "ci95": [
+     0.0026,
+     0.017
+    ]
+   }
+  }
+ },
+ "vs_tls_enriched_tracing": {
+  "executions": 600,
+  "labels_differ": 49,
+  "labels_differ_breakdown": {
+   "oracle=exposed | AgentCBOM=exposed | B4b=pq-observed | uninstrumented client seen only by the sensor (fallback F)": 36,
+   "oracle=pq | AgentCBOM=pq-boundary-complete | B4b=unverified | other": 2,
+   "oracle=pq | AgentCBOM=unverified | B4b=pq-observed | Via names an undeclared intermediary": 11
+  },
+  "agentcbom_right_b4b_wrong": 36,
+  "b4b_false_pq_claims": {
+   "k": 36,
+   "n": 600,
+   "rate": 0.06,
+   "ci95": [
+    0.0437,
+    0.0819
+   ]
+  },
+  "agentcbom_false_pq_claims": {
+   "k": 0,
+   "n": 600,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0064
+   ],
+   "upper95_one_sided_exact": 0.005
+  },
+  "b4b_exposure_recall": {
+   "k": 286,
+   "n": 322,
+   "rate": 0.8882,
+   "ci95": [
+    0.8491,
+    0.9181
+   ]
+  },
+  "agentcbom_exposure_recall": {
+   "k": 322,
+   "n": 322,
+   "rate": 1.0,
+   "ci95": [
+    0.9882,
+    1.0
+   ]
+  },
+  "without_uninstrumented_tool": {
+   "executions": 528,
+   "labels_differ": 13,
+   "b4b_false_pq_claims": {
+    "k": 0,
+    "n": 528,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0072
+    ],
+    "upper95_one_sided_exact": 0.0057
+   },
+   "agentcbom_false_pq_claims": {
+    "k": 0,
+    "n": 528,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.0072
+    ],
+    "upper95_one_sided_exact": 0.0057
+   },
+   "b4b_missed_exposed": 0,
+   "agentcbom_missed_exposed": 0
+  },
+  "readiness_tier": {
+   "agentcbom_boundary_complete": 229,
+   "agentcbom_pq_observed_only": 38,
+   "b4b_pq_observed": 312,
+   "b4b_pq_observed_with_terminal_outside_boundary": 49
+  },
+  "differing_executions": [
+   {
+    "exec": "C01-0044",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C01-0087",
+    "task_id": 12,
+    "oracle": "pq",
+    "agentcbom": "pq-boundary-complete",
+    "b4b": "unverified",
+    "cause": "other"
+   },
+   {
+    "exec": "C01-0059",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C01-0074",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C01-0097",
+    "task_id": 7,
+    "oracle": "pq",
+    "agentcbom": "unverified",
+    "b4b": "pq-observed",
+    "cause": "Via names an undeclared intermediary"
+   },
+   {
+    "exec": "C01-0029",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C01-0104",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C01-0119",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C01-0014",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C01-0089",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C02-0119",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C02-0022",
+    "task_id": 7,
+    "oracle": "pq",
+    "agentcbom": "unverified",
+    "b4b": "pq-observed",
+    "cause": "Via names an undeclared intermediary"
+   },
+   {
+    "exec": "C02-0044",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C02-0014",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C02-0104",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C02-0029",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C02-0089",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C02-0074",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C03-0118",
+    "task_id": 13,
+    "oracle": "pq",
+    "agentcbom": "unverified",
+    "b4b": "pq-observed",
+    "cause": "Via names an undeclared intermediary"
+   },
+   {
+    "exec": "C03-0119",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C03-0044",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C03-0104",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C03-0014",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C03-0074",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C03-0059",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C03-0029",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C03-0034",
+    "task_id": 4,
+    "oracle": "pq",
+    "agentcbom": "unverified",
+    "b4b": "pq-observed",
+    "cause": "Via names an undeclared intermediary"
+   },
+   {
+    "exec": "C03-0022",
+    "task_id": 7,
+    "oracle": "pq",
+    "agentcbom": "unverified",
+    "b4b": "pq-observed",
+    "cause": "Via names an undeclared intermediary"
+   },
+   {
+    "exec": "C04-0022",
+    "task_id": 7,
+    "oracle": "pq",
+    "agentcbom": "unverified",
+    "b4b": "pq-observed",
+    "cause": "Via names an undeclared intermediary"
+   },
+   {
+    "exec": "C04-0119",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C04-0044",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C04-0034",
+    "task_id": 4,
+    "oracle": "pq",
+    "agentcbom": "unverified",
+    "b4b": "pq-observed",
+    "cause": "Via names an undeclared intermediary"
+   },
+   {
+    "exec": "C04-0104",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C04-0013",
+    "task_id": 13,
+    "oracle": "pq",
+    "agentcbom": "unverified",
+    "b4b": "pq-observed",
+    "cause": "Via names an undeclared intermediary"
+   },
+   {
+    "exec": "C04-0059",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C04-0014",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C04-0029",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C04-0089",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C04-0067",
+    "task_id": 7,
+    "oracle": "pq",
+    "agentcbom": "unverified",
+    "b4b": "pq-observed",
+    "cause": "Via names an undeclared intermediary"
+   },
+   {
+    "exec": "C04-0074",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C05-0059",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C05-0044",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C05-0074",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C05-0004",
+    "task_id": 4,
+    "oracle": "pq",
+    "agentcbom": "pq-boundary-complete",
+    "b4b": "unverified",
+    "cause": "other"
+   },
+   {
+    "exec": "C05-0014",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C05-0104",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C05-0119",
+    "task_id": 14,
+    "oracle": "exposed",
+    "agentcbom": "exposed",
+    "b4b": "pq-observed",
+    "cause": "uninstrumented client seen only by the sensor (fallback F)"
+   },
+   {
+    "exec": "C05-0007",
+    "task_id": 7,
+    "oracle": "pq",
+    "agentcbom": "unverified",
+    "b4b": "pq-observed",
+    "cause": "Via names an undeclared intermediary"
+   },
+   {
+    "exec": "C05-0052",
+    "task_id": 7,
+    "oracle": "pq",
+    "agentcbom": "unverified",
+    "b4b": "pq-observed",
+    "cause": "Via names an undeclared intermediary"
+   }
+  ]
+ },
+ "first_hop_extra_pairs": {
+  "count": 24,
+  "by_request_status": {
+   "error": 24
+  },
+  "by_service": {
+   "inference-fallback.lab": 16,
+   "inference.lab": 8
+  },
+  "instance_unmatched": 22
+ },
+ "cbom": {
+  "emitted": 600,
+  "validated": 600,
+  "schema_invalid": {
+   "k": 0,
+   "n": 600,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0064
+   ],
+   "upper95_one_sided_exact": 0.005
+  },
+  "invalid_reasons_sampled": {},
+  "with_default_port_url_normalised": {
+   "validated": 600,
+   "schema_invalid": 0
+  },
+  "bytes_mean": 13668
+ },
+ "behaviour": {
+  "executions": 600,
+  "errors": {
+   "k": 0,
+   "n": 600,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0064
+   ],
+   "upper95_one_sided_exact": 0.005
+  },
+  "error_kinds": {},
+  "no_tool_call": {
+   "k": 101,
+   "n": 600,
+   "rate": 0.1683,
+   "ci95": [
+    0.1405,
+    0.2004
+   ]
+  },
+  "delegation_required_not_delegated": {
+   "k": 79,
+   "n": 240,
+   "rate": 0.3292,
+   "ci95": [
+    0.2728,
+    0.3909
+   ]
+  },
+  "delegated_executions": 161,
+  "delegated_without_being_required": 0,
+  "public_fetch_required_not_fetched": {
+   "k": 68,
+   "n": 160,
+   "rate": 0.425,
+   "ci95": [
+    0.351,
+    0.5025
+   ]
+  },
+  "subagent_tasks": 165,
+  "subagent_errors": {
+   "k": 0,
+   "n": 165,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0228
+   ],
+   "upper95_one_sided_exact": 0.018
+  },
+  "subagent_no_tool_call": {
+   "k": 3,
+   "n": 165,
+   "rate": 0.0182,
+   "ci95": [
+    0.0062,
+    0.0521
+   ]
+  },
+  "model_calls_supervisor": 2235,
+  "model_calls_per_execution_mean": 3.73,
+  "model_turns_without_tool_call_before_last": 777,
+  "requests_counted_per_execution_mean": 5.25,
+  "tokens_in_per_execution_mean": 3933,
+  "tokens_out_per_execution_mean": 204,
+  "tool_calls": 858,
+  "tool_call_counts": {
+   "kb_search": 71,
+   "price_quote": 72,
+   "docs_lookup": 81,
+   "ask_research_agent": 165,
+   "account_balance": 72,
+   "web_search": 54,
+   "archive_fetch": 56,
+   "geocode": 81,
+   "weather_forecast": 80,
+   "fetch_public_page": 126
+  },
+  "distinct_tool_paths": 63,
+  "tool_errors": {
+   "fetch_public_page:ConnectError": 7
+  },
+  "fallback_executions": 85,
+  "per_task": {
+   "0": {
+    "executions": 40,
+    "no_tool_call": 0,
+    "delegated": 0,
+    "needs_delegation": false,
+    "oracle_labels": {
+     "exposed": 40
+    },
+    "distinct_tool_paths": 1
+   },
+   "1": {
+    "executions": 40,
+    "no_tool_call": 0,
+    "delegated": 40,
+    "needs_delegation": true,
+    "oracle_labels": {
+     "exposed": 39,
+     "pq": 1
+    },
+    "distinct_tool_paths": 6
+   },
+   "2": {
+    "executions": 40,
+    "no_tool_call": 0,
+    "delegated": 40,
+    "needs_delegation": true,
+    "oracle_labels": {
+     "pq": 34,
+     "exposed": 6
+    },
+    "distinct_tool_paths": 5
+   },
+   "3": {
+    "executions": 40,
+    "no_tool_call": 0,
+    "delegated": 27,
+    "needs_delegation": true,
+    "oracle_labels": {
+     "exposed": 39,
+     "pq": 1
+    },
+    "distinct_tool_paths": 5
+   },
+   "4": {
+    "executions": 40,
+    "no_tool_call": 0,
+    "delegated": 0,
+    "needs_delegation": false,
+    "oracle_labels": {
+     "pq": 24,
+     "exposed": 16
+    },
+    "distinct_tool_paths": 2
+   },
+   "5": {
+    "executions": 40,
+    "no_tool_call": 0,
+    "delegated": 0,
+    "needs_delegation": false,
+    "oracle_labels": {
+     "exposed": 40
+    },
+    "distinct_tool_paths": 3
+   },
+   "6": {
+    "executions": 40,
+    "no_tool_call": 0,
+    "delegated": 0,
+    "needs_delegation": false,
+    "oracle_labels": {
+     "pq": 34,
+     "exposed": 6
+    },
+    "distinct_tool_paths": 5
+   },
+   "7": {
+    "executions": 40,
+    "no_tool_call": 7,
+    "delegated": 0,
+    "needs_delegation": false,
+    "oracle_labels": {
+     "pq": 24,
+     "exposed": 16
+    },
+    "distinct_tool_paths": 4
+   },
+   "8": {
+    "executions": 40,
+    "no_tool_call": 29,
+    "delegated": 9,
+    "needs_delegation": true,
+    "oracle_labels": {
+     "pq": 17,
+     "exposed": 23
+    },
+    "distinct_tool_paths": 9
+   },
+   "9": {
+    "executions": 40,
+    "no_tool_call": 0,
+    "delegated": 0,
+    "needs_delegation": false,
+    "oracle_labels": {
+     "pq": 40
+    },
+    "distinct_tool_paths": 2
+   },
+   "10": {
+    "executions": 40,
+    "no_tool_call": 2,
+    "delegated": 38,
+    "needs_delegation": true,
+    "oracle_labels": {
+     "pq": 30,
+     "exposed": 10
+    },
+    "distinct_tool_paths": 13
+   },
+   "11": {
+    "executions": 40,
+    "no_tool_call": 24,
+    "delegated": 0,
+    "needs_delegation": false,
+    "oracle_labels": {
+     "exposed": 24,
+     "pq": 16
+    },
+    "distinct_tool_paths": 8
+   },
+   "12": {
+    "executions": 40,
+    "no_tool_call": 12,
+    "delegated": 0,
+    "needs_delegation": false,
+    "oracle_labels": {
+     "exposed": 12,
+     "pq": 28
+    },
+    "distinct_tool_paths": 8
+   },
+   "13": {
+    "executions": 40,
+    "no_tool_call": 27,
+    "delegated": 7,
+    "needs_delegation": true,
+    "oracle_labels": {
+     "exposed": 11,
+     "pq": 29
+    },
+    "distinct_tool_paths": 13
+   },
+   "14": {
+    "executions": 40,
+    "no_tool_call": 0,
+    "delegated": 0,
+    "needs_delegation": false,
+    "oracle_labels": {
+     "exposed": 40
+    },
+    "distinct_tool_paths": 1
+   }
+  },
+  "latency_s_mean": 19.2,
+  "wall_s_total": 1526
+ },
+ "public_endpoints": {
+  "requests": 126,
+  "connections": 126,
+  "oracle_group_per_connection": {
+   "www.gnu.org|0x001d": 14,
+   "example.com|0x11ec": 17,
+   "www.wikipedia.org|0x11ec": 16,
+   "github.com|0x001d": 19,
+   "www.python.org|0x11ec": 16,
+   "www.debian.org|0x11ec": 19,
+   "www.ietf.org|0x11ec": 18,
+   "www.gnu.org|None": 5,
+   "example.com|None": 1,
+   "www.debian.org|None": 1
+  },
+  "class_oracle_vs_agentcbom_on_attributed_pairs": {
+   "www.gnu.org|oracle=classical-qv|agentcbom=classical-qv": 14,
+   "example.com|oracle=hybrid-pq|agentcbom=hybrid-pq": 17,
+   "www.wikipedia.org|oracle=hybrid-pq|agentcbom=hybrid-pq": 16,
+   "github.com|oracle=classical-qv|agentcbom=classical-qv": 19,
+   "www.python.org|oracle=hybrid-pq|agentcbom=hybrid-pq": 16,
+   "www.debian.org|oracle=hybrid-pq|agentcbom=hybrid-pq": 19,
+   "www.ietf.org|oracle=hybrid-pq|agentcbom=hybrid-pq": 18
+  },
+  "http_status": {
+   "www.gnu.org|200": 14,
+   "example.com|200": 17,
+   "www.wikipedia.org|301": 16,
+   "github.com|200": 19,
+   "www.python.org|200": 16,
+   "www.debian.org|404": 19,
+   "www.ietf.org|200": 18,
+   "www.gnu.org|error:ConnectError": 5,
+   "www.debian.org|error:ConnectError": 1,
+   "example.com|error:ConnectError": 1
+  },
+  "header_names_sent": [
+   "accept",
+   "accept-encoding",
+   "connection",
+   "host",
+   "user-agent"
+  ],
+  "user_agents_sent": [
+   "generic-http-client/1.0"
+  ],
+  "via_undeclared_notes": {
+   "undeclared-intermediary:varnish": 48
+  }
+ },
+ "evidence": {
+  "sensor": [
+   {
+    "ev": "stats",
+    "t": 1796969062.8034873,
+    "uptime_s": 295.6596841812134,
+    "packets": 10121,
+    "tcp_in_scope": 7260,
+    "hs": 372,
+    "cleartext": 16,
+    "incomplete": 0,
+    "kernel_packets": 20242,
+    "kernel_drops": 0
+   },
+   {
+    "ev": "stats",
+    "t": 1796969367.4027405,
+    "uptime_s": 296.7323319911957,
+    "packets": 9936,
+    "tcp_in_scope": 7043,
+    "hs": 352,
+    "cleartext": 16,
+    "incomplete": 2,
+    "kernel_packets": 19872,
+    "kernel_drops": 0
+   },
+   {
+    "ev": "stats",
+    "t": 1796969697.9011297,
+    "uptime_s": 323.15085649490356,
+    "packets": 9840,
+    "tcp_in_scope": 6964,
+    "hs": 346,
+    "cleartext": 15,
+    "incomplete": 1,
+    "kernel_packets": 19680,
+    "kernel_drops": 0
+   },
+   {
+    "ev": "stats",
+    "t": 1796970007.9568384,
+    "uptime_s": 302.63023591041565,
+    "packets": 9703,
+    "tcp_in_scope": 6837,
+    "hs": 347,
+    "cleartext": 11,
+    "incomplete": 1,
+    "kernel_packets": 19406,
+    "kernel_drops": 0
+   },
+   {
+    "ev": "stats",
+    "t": 1796970333.842742,
+    "uptime_s": 318.2501907348633,
+    "packets": 9861,
+    "tcp_in_scope": 6941,
+    "hs": 343,
+    "cleartext": 14,
+    "incomplete": 3,
+    "kernel_packets": 19722,
+    "kernel_drops": 0
+   }
+  ],
+  "agentcbom_unknown_reasons": {
+   "undeclared intermediary": 48
+  },
+  "outside_boundary_terminals": {
+   "www.gnu.org": 14,
+   "example.com": 17,
+   "www.wikipedia.org": 16,
+   "github.com": 19,
+   "www.python.org": 16,
+   "www.debian.org": 19,
+   "www.ietf.org": 18
+  },
+  "agentcbom_labels": {
+   "exposed": 322,
+   "pq-boundary-complete": 229,
+   "pq-observed": 38,
+   "unverified": 11
+  },
+  "request_level": {
+   "request_first_hop": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "ci95_t": [
+     1.0,
+     1.0
+    ],
+    "min": 1.0,
+    "n": 5
+   },
+   "request_downstream": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "ci95_t": [
+     1.0,
+     1.0
+    ],
+    "min": 1.0,
+    "n": 5
+   }
+  },
+  "classification_errors": 0,
+  "boundary_complete_precision": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ }
+}

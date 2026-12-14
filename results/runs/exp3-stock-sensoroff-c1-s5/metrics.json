@@ -1,0 +1,30 @@
+{
+ "name": "exp3-stock-sensoroff-c1",
+ "seed": 5,
+ "n": 300,
+ "concurrency": 1,
+ "config": {
+  "c": 1,
+  "tracing": "stock",
+  "tb": {
+   "sensor": false
+  },
+  "evaluate_it": false,
+  "py": ".venv314"
+ },
+ "netns": false,
+ "wall_s": 2.605,
+ "latency": {
+  "n": 300,
+  "mean_ms": 8.628273804982504,
+  "p50_ms": 7.86280632019043,
+  "p95_ms": 17.16303825378418,
+  "errors": 0
+ },
+ "sensor_cpu_s": null,
+ "telemetry_bytes": {
+  "spans": 1040438,
+  "sensor": 0,
+  "evidence": 47253
+ }
+}

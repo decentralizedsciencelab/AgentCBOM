@@ -1,0 +1,3 @@
+{"ev": "req", "host": "archive-mcp.lab", "t": 1796155731.943538, "backend_peer_port": 36390, "gt_exec": "e001-00021", "gt_call": "e001-00021:3.0", "mcp_method": "tools/call", "mcp_name": "fetch"}
+{"ev": "req", "host": "archive-mcp.lab", "t": 1796155731.9903812, "backend_peer_port": 36396, "gt_exec": "e001-00021", "gt_call": "e001-00021:3.0", "mcp_method": "tools/list", "mcp_name": null}
+{"ev": "req", "host": "archive-mcp.lab", "t": 1796155732.7403138, "backend_peer_port": 36410, "gt_exec": "e001-00091", "gt_call": "e001-00091:3.0", "mcp_method": "tools/call", "mcp_name": "fetch"}

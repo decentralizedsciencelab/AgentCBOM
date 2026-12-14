@@ -1,0 +1,31 @@
+{
+ "variant": "drain",
+ "seed": 4,
+ "t_up_s": 15.0,
+ "t_drain_s": 30.0,
+ "t_end_s": 45.0,
+ "tasks": "travel,translate,research,kb",
+ "concurrency": 4,
+ "pace_ms": 200,
+ "max_conn": 8,
+ "agent": "CPython 3.15.2",
+ "upgraded": [
+  "weather.lab",
+  "translate.internal"
+ ],
+ "events": [
+  {
+   "what": "upgrade",
+   "t": 1796169313.320349
+  },
+  {
+   "what": "drain",
+   "t": 1796169328.3271182
+  }
+ ],
+ "t0": 1796169298.3177881,
+ "agent_summary": {
+  "executions": 857,
+  "wall_s": 45.153
+ }
+}

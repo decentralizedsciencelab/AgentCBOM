@@ -1,0 +1,16 @@
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155719.892701, "backend_peer_port": 51432, "gt_exec": "e005-00014", "gt_call": "e005-00014:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155719.931068, "backend_peer_port": 51442, "gt_exec": "e005-00014", "gt_call": "e005-00014:2.0", "mcp_method": "tools/list", "mcp_name": null}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155719.9714959, "backend_peer_port": 51446, "gt_exec": "e005-00028", "gt_call": "e005-00028:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155720.1990237, "backend_peer_port": 51460, "gt_exec": "e005-00049", "gt_call": "e005-00049:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155720.4693673, "backend_peer_port": 51462, "gt_exec": "e005-00077", "gt_call": "e005-00077:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155720.5370536, "backend_peer_port": 51468, "gt_exec": "e005-00084", "gt_call": "e005-00084:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155720.64373, "backend_peer_port": 51474, "gt_exec": "e005-00091", "gt_call": "e005-00091:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155720.889565, "backend_peer_port": 51484, "gt_exec": "e005-00119", "gt_call": "e005-00119:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155721.042151, "backend_peer_port": 51492, "gt_exec": "e005-00133", "gt_call": "e005-00133:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155721.1198063, "backend_peer_port": 51502, "gt_exec": "e005-00140", "gt_call": "e005-00140:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155721.3516598, "backend_peer_port": 51508, "gt_exec": "e005-00161", "gt_call": "e005-00161:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155721.4472682, "backend_peer_port": 51520, "gt_exec": "e005-00175", "gt_call": "e005-00175:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155721.8126693, "backend_peer_port": 51528, "gt_exec": "e005-00210", "gt_call": "e005-00210:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155722.102514, "backend_peer_port": 51534, "gt_exec": "e005-00245", "gt_call": "e005-00245:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155722.3797007, "backend_peer_port": 51540, "gt_exec": "e005-00273", "gt_call": "e005-00273:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796155722.54697, "backend_peer_port": 51544, "gt_exec": "e005-00287", "gt_call": "e005-00287:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}

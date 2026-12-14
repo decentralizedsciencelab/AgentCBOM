@@ -1,0 +1,15 @@
+# docker compose -f deploy/docker-compose.yml up --build
+services:
+  agentcbom:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        BASE_IMAGE: agentcbom-base:offline
+    privileged: true          # port-reuse stress test only; otherwise cap_add: [NET_RAW]
+    environment:
+      REPS: "5"
+      N: "300"
+      ONLY: "exp1,stress,exp3"
+    volumes:
+      - ../results-repro:/opt/agentcbom/results

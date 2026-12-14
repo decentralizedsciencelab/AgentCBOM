@@ -1,0 +1,12 @@
+Unhandled exception in client_connected_cb
+transport: <asyncio.sslproto._SSLProtocolTransport object at 0x7fa46f716210>
+Traceback (most recent call last):
+  File "/home/claude/agentcbom/testbed/svc.py", line 365, in handle
+    status, uh, ubody = await read_response(ur)
+                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/agentcbom/testbed/svc.py", line 85, in read_response
+    head = await reader.readuntil(b"\r\n\r\n")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/.local/share/uv/python/cpython-3.15.2-linux-x86_64-gnu/lib/python3.15/asyncio/streams.py", line 688, in readuntil
+    raise exceptions.IncompleteReadError(chunk, None)
+asyncio.exceptions.IncompleteReadError: 0 bytes read on a total of undefined expected bytes

@@ -1,0 +1,28 @@
+{
+ "sbom_serial": "urn:uuid:2e9b51ce-2b33-4b9f-9cbc-1e6bcfda5af8",
+ "cbom_serial": "urn:uuid:e7424613-4473-404b-8807-c7fd099fd569",
+ "sbom_components": 67,
+ "sbom_digest": "393789fd68df2c681f0d90cd17e98f590e668b6feea229442dc9d67e0cf9db43",
+ "groups_offered": [
+  "X25519MLKEM768",
+  "X25519",
+  "secp256r1",
+  "MLKEM768"
+ ],
+ "trust_anchor_sig": "ecdsa-with-SHA256",
+ "declared_services": [
+  "delegate.lab",
+  "docs-mcp.lab",
+  "egress.lab",
+  "geo.lab",
+  "inference.lab",
+  "ledger-mcp.lab",
+  "legacy.lab",
+  "maps.lab",
+  "search.lab",
+  "weather.lab"
+ ],
+ "posture_optimistic": "pq-protected",
+ "posture_conservative": "exposed",
+ "cbom_schema_error": null
+}

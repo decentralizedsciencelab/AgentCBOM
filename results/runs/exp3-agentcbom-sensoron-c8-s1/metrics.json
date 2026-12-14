@@ -1,0 +1,30 @@
+{
+ "name": "exp3-agentcbom-sensoron-c8",
+ "seed": 1,
+ "n": 300,
+ "concurrency": 8,
+ "config": {
+  "c": 8,
+  "tracing": "agentcbom",
+  "tb": {
+   "sensor": true
+  },
+  "evaluate_it": false,
+  "py": ".venv314"
+ },
+ "netns": false,
+ "wall_s": 4.166,
+ "latency": {
+  "n": 300,
+  "mean_ms": 109.34825261433919,
+  "p50_ms": 101.37391090393066,
+  "p95_ms": 204.7107219696045,
+  "errors": 0
+ },
+ "sensor_cpu_s": 0.56,
+ "telemetry_bytes": {
+  "spans": 1915851,
+  "sensor": 493272,
+  "evidence": 43479
+ }
+}

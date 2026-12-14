@@ -1,0 +1,19 @@
+21:13:38 exp1-pooled-c1 s1 ok 13.1s lat=11.2ms
+21:13:51 exp1-pooled-c4 s1 ok 12.7s lat=46.2ms
+21:14:05 exp1-pooled-c16 s1 ok 14.6s lat=263.7ms
+21:14:23 exp1-fresh-c1 s1 ok 17.4s lat=25.0ms
+21:14:37 exp1-fresh-c4 s1 ok 14.3s lat=65.6ms
+21:14:52 exp1-fresh-c16 s1 ok 14.9s lat=281.8ms
+21:15:05 exp1-opaqueproxy-pooled-c4 s1 ok 12.9s lat=46.7ms
+21:15:19 exp1-agent315-pooled-c4 s1 ok 14.2s lat=48.2ms
+21:15:28 exp1-stocktracing-pooled-c4 s1 ok 9.1s lat=46.0ms
+21:15:42 stress-failures-retries s1 ok 13.5s lat=116.0ms
+21:15:54 stress-preexisting-conns-agent314 s1 ok 12.0s lat=56.3ms
+21:16:06 stress-preexisting-conns-agent315 s1 ok 12.0s lat=51.6ms
+21:16:22 stress-legacy-persistent s1 ok 16.5s lat=181.0ms
+21:16:37 stress-intermediaries-via s1 ok 14.7s lat=115.1ms
+21:16:52 stress-intermediaries-stealth s1 ok 14.8s lat=117.1ms
+21:17:07 stress-intermediaries-stealth-agent315 s1 ok 15.2s lat=115.7ms
+21:17:24 stress-rolling-upgrade s1 ok 17.5s lat=169.1ms
+21:17:51 stress-portreuse-fresh-c16 s1 ok 26.1s lat=349.8ms
+DONE

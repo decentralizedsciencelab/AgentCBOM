@@ -1,0 +1,30 @@
+{
+ "name": "exp3-off-sensoroff-c1",
+ "seed": 4,
+ "n": 300,
+ "concurrency": 1,
+ "config": {
+  "c": 1,
+  "tracing": "off",
+  "tb": {
+   "sensor": false
+  },
+  "evaluate_it": false,
+  "py": ".venv314"
+ },
+ "netns": false,
+ "wall_s": 2.142,
+ "latency": {
+  "n": 300,
+  "mean_ms": 7.072582244873047,
+  "p50_ms": 6.136178970336914,
+  "p95_ms": 15.069246292114258,
+  "errors": 0
+ },
+ "sensor_cpu_s": null,
+ "telemetry_bytes": {
+  "spans": 0,
+  "sensor": 0,
+  "evidence": 37072
+ }
+}

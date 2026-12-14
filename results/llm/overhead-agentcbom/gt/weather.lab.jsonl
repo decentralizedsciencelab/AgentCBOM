@@ -1,0 +1,8 @@
+{"ev":"conn","host":"weather.lab","conn":"127.0.0.10:40109->127.0.1.5:8443","t":1796158844.7922666,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"x25519","resumed":false}
+{"ev":"req","host":"weather.lab","conn":"127.0.0.10:40109->127.0.1.5:8443","t":1796158844.7925222,"path":"/forecast","gt_exec":"L07-0008","gt_call":"L07-0008:1.1","via":null,"status":200}
+{"ev":"req","host":"weather.lab","conn":"127.0.0.10:40109->127.0.1.5:8443","t":1796158858.1399107,"path":"/forecast","gt_exec":"L07-0010","gt_call":"L07-0010:1.1","via":null,"status":200}
+{"ev":"req","host":"weather.lab","conn":"127.0.0.10:40109->127.0.1.5:8443","t":1796158899.3742285,"path":"/forecast","gt_exec":"L07-0020","gt_call":"L07-0020:1.1","via":null,"status":200}
+{"ev":"req","host":"weather.lab","conn":"127.0.0.10:40109->127.0.1.5:8443","t":1796158911.942926,"path":"/forecast","gt_exec":"L07-0022","gt_call":"L07-0022:1.1","via":null,"status":200}
+{"ev":"req","host":"weather.lab","conn":"127.0.0.10:40109->127.0.1.5:8443","t":1796158953.9430168,"path":"/forecast","gt_exec":"L07-0032","gt_call":"L07-0032:1.1","via":null,"status":200}
+{"ev":"req","host":"weather.lab","conn":"127.0.0.10:40109->127.0.1.5:8443","t":1796158967.336187,"path":"/forecast","gt_exec":"L07-0034","gt_call":"L07-0034:1.1","via":null,"status":200}
+{"ev":"close","host":"weather.lab","conn":"127.0.0.10:40109->127.0.1.5:8443","t":1796158973.4986746}

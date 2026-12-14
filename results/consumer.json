@@ -1,0 +1,327 @@
+{
+ "exp1-agent315-pooled-c4-s1": {
+  "cboms": 300,
+  "schema_invalid_of_30": 0,
+  "consumer": {
+   "executions": 300,
+   "labels": {
+    "pq-boundary-complete": 116,
+    "exposed": 184
+   },
+   "Q1_executions_with_quantum_vulnerable_dependencies": {
+    "count": 184,
+    "share": 0.6133,
+    "examples": {
+     "e001-00002": [
+      "translate.internal"
+     ],
+     "e001-00004": [
+      "weather.lab"
+     ],
+     "e001-00005": [
+      "weather.lab"
+     ]
+    }
+   },
+   "Q2_dependencies_absent_from_build_inventory": {
+    "endpoints": {
+     "inference-fallback.lab": 54,
+     "translate.internal": 53,
+     "kb.internal": 50,
+     "archive-mcp.lab": 41
+    },
+    "executions_affected": 174
+   },
+   "Q3_executions_with_incomplete_evidence": {
+    "count": 33,
+    "by_aggregate": {
+     "unknown": 33
+    },
+    "examples": {
+     "e001-00010": {
+      "aggregate": "unknown",
+      "why": "Not established: no segments observed. The absence of a Via header is not evidence that no intermediary exists.",
+      "unknown": [
+       "agent"
+      ]
+     },
+     "e001-00019": {
+      "aggregate": "unknown",
+      "why": "Not established: no segments observed. The absence of a Via header is not evidence that no intermediary exists.",
+      "unknown": [
+       "agent"
+      ]
+     }
+    }
+   },
+   "Q4_endpoints_introducing_classical_key_establishment": {
+    "weather.lab": {
+     "classical-qv": 74
+    },
+    "inference-fallback.lab": {
+     "classical-qv": 54
+    },
+    "translate.internal": {
+     "classical-qv": 53
+    },
+    "ledger-mcp.lab": {
+     "classical-qv": 33
+    },
+    "legacy.lab": {
+     "unencrypted": 33
+    }
+   },
+   "Q5_traceability_to_baseline": {
+    "executions_linked_by_bom_link": 300,
+    "baseline_linked_to_sbom": true,
+    "dependencies_traced": 2617,
+    "dependencies_untraced": 198,
+    "traced_share": 0.9297,
+    "untraced": {
+     "svc:inference-fallback.lab": 54,
+     "svc:translate.internal": 53,
+     "svc:kb.internal": 50,
+     "svc:archive-mcp.lab": 41
+    }
+   },
+   "readiness_gate": {
+    "policy": "every execution pq-boundary-complete",
+    "passes": false,
+    "blocking_executions": 184
+   },
+   "seconds": 0.055,
+   "input_bytes": 4068774
+  },
+  "tracing_comparison": {
+   "q1_tracing_count": 184,
+   "q1_cbom_count": 184,
+   "q1_jaccard": 1.0,
+   "spans_with_tls_group": 1422,
+   "answerable_from_traces": {
+    "Q1": true,
+    "Q4": true,
+    "Q2": false,
+    "Q3": false,
+    "Q5": false
+   }
+  },
+  "exposed_label_count": 184
+ },
+ "stress-intermediaries-via-s1": {
+  "cboms": 300,
+  "schema_invalid_of_30": 0,
+  "consumer": {
+   "executions": 300,
+   "labels": {
+    "pq-boundary-complete": 123,
+    "unverified": 36,
+    "exposed": 141
+   },
+   "Q1_executions_with_quantum_vulnerable_dependencies": {
+    "count": 141,
+    "share": 0.47,
+    "examples": {
+     "e001-00003": [
+      "translate.internal"
+     ],
+     "e001-00005": [
+      "translate.internal"
+     ],
+     "e001-00010": [
+      "translate.internal"
+     ]
+    }
+   },
+   "Q2_dependencies_absent_from_build_inventory": {
+    "endpoints": {
+     "kb.internal": 136,
+     "translate.internal": 92,
+     "edge2.internal": 86,
+     "inference-fallback.lab": 46,
+     "archive-mcp.lab": 2
+    },
+    "executions_affected": 243
+   },
+   "Q3_executions_with_incomplete_evidence": {
+    "count": 53,
+    "by_aggregate": {
+     "incomplete": 43,
+     "unknown": 10
+    },
+    "examples": {
+     "e001-00001": {
+      "aggregate": "incomplete",
+      "why": "Not established: known gaps in the observed path. The absence of a Via header is not evidence that no intermediary exists.",
+      "unknown": [
+       "svc:maps.lab",
+       "svc:unobserved-beyond-maps.lab"
+      ]
+     },
+     "e001-00008": {
+      "aggregate": "incomplete",
+      "why": "Not established: known gaps in the observed path. The absence of a Via header is not evidence that no intermediary exists.",
+      "unknown": [
+       "svc:maps.lab",
+       "svc:unobserved-beyond-maps.lab"
+      ]
+     }
+    }
+   },
+   "Q4_endpoints_introducing_classical_key_establishment": {
+    "translate.internal": {
+     "classical-qv": 92
+    },
+    "inference-fallback.lab": {
+     "classical-qv": 46
+    },
+    "weather.lab": {
+     "classical-qv": 11
+    },
+    "ledger-mcp.lab": {
+     "classical-qv": 10
+    },
+    "legacy.lab": {
+     "unencrypted": 10
+    }
+   },
+   "Q5_traceability_to_baseline": {
+    "executions_linked_by_bom_link": 300,
+    "baseline_linked_to_sbom": true,
+    "dependencies_traced": 2477,
+    "dependencies_untraced": 362,
+    "traced_share": 0.8725,
+    "untraced": {
+     "svc:kb.internal": 136,
+     "svc:translate.internal": 92,
+     "svc:edge2.internal": 86,
+     "svc:inference-fallback.lab": 46,
+     "svc:archive-mcp.lab": 2
+    }
+   },
+   "readiness_gate": {
+    "policy": "every execution pq-boundary-complete",
+    "passes": false,
+    "blocking_executions": 177
+   },
+   "seconds": 0.111,
+   "input_bytes": 4059584
+  },
+  "tracing_comparison": {
+   "q1_tracing_count": 135,
+   "q1_cbom_count": 141,
+   "q1_jaccard": 0.5593,
+   "spans_with_tls_group": 0,
+   "answerable_from_traces": {
+    "Q1": false,
+    "Q4": false,
+    "Q2": false,
+    "Q3": false,
+    "Q5": false
+   }
+  },
+  "exposed_label_count": 141
+ },
+ "v2-model": {
+  "cboms": 96,
+  "schema_invalid_of_30": 0,
+  "consumer": {
+   "executions": 96,
+   "labels": {
+    "exposed": 55,
+    "pq-boundary-complete": 41
+   },
+   "Q1_executions_with_quantum_vulnerable_dependencies": {
+    "count": 55,
+    "share": 0.5729,
+    "examples": {
+     "L21-0000": [
+      "weather.lab"
+     ],
+     "L21-0002": [
+      "legacy.lab"
+     ],
+     "L21-0004": [
+      "ledger-mcp.lab"
+     ]
+    }
+   },
+   "Q2_dependencies_absent_from_build_inventory": {
+    "endpoints": {
+     "kb.internal": 24,
+     "translate.internal": 24,
+     "archive-mcp.lab": 16
+    },
+    "executions_affected": 64
+   },
+   "Q3_executions_with_incomplete_evidence": {
+    "count": 8,
+    "by_aggregate": {
+     "unknown": 8
+    },
+    "examples": {
+     "L21-0002": {
+      "aggregate": "unknown",
+      "why": "Not established: no segments observed. The absence of a Via header is not evidence that no intermediary exists.",
+      "unknown": [
+       "agent"
+      ]
+     },
+     "L21-0014": {
+      "aggregate": "unknown",
+      "why": "Not established: no segments observed. The absence of a Via header is not evidence that no intermediary exists.",
+      "unknown": [
+       "agent"
+      ]
+     }
+    }
+   },
+   "Q4_endpoints_introducing_classical_key_establishment": {
+    "translate.internal": {
+     "classical-qv": 24
+    },
+    "weather.lab": {
+     "classical-qv": 16
+    },
+    "ledger-mcp.lab": {
+     "classical-qv": 15
+    },
+    "legacy.lab": {
+     "unencrypted": 8
+    }
+   },
+   "Q5_traceability_to_baseline": {
+    "executions_linked_by_bom_link": 96,
+    "baseline_linked_to_sbom": true,
+    "dependencies_traced": 808,
+    "dependencies_untraced": 64,
+    "traced_share": 0.9266,
+    "untraced": {
+     "svc:kb.internal": 24,
+     "svc:translate.internal": 24,
+     "svc:archive-mcp.lab": 16
+    }
+   },
+   "readiness_gate": {
+    "policy": "every execution pq-boundary-complete",
+    "passes": false,
+    "blocking_executions": 55
+   },
+   "seconds": 0.024,
+   "input_bytes": 1124259
+  },
+  "tracing_comparison": {
+   "q1_tracing_count": 24,
+   "q1_cbom_count": 55,
+   "q1_jaccard": 0.4364,
+   "spans_with_tls_group": 0,
+   "answerable_from_traces": {
+    "Q1": false,
+    "Q4": false,
+    "Q2": false,
+    "Q3": false,
+    "Q5": false
+   }
+  },
+  "exposed_label_count": 55
+ }
+}

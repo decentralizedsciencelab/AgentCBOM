@@ -1,0 +1,443 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.7",
+ "serialNumber": "urn:uuid:e7424613-4473-404b-8807-c7fd099fd569",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-01T20:02:47+00:00",
+  "lifecycles": [
+   {
+    "phase": "build"
+   }
+  ],
+  "tools": {
+   "components": [
+    {
+     "type": "application",
+     "name": "agentcbom-correlator",
+     "version": "0.1.0"
+    }
+   ]
+  },
+  "component": {
+   "type": "application",
+   "bom-ref": "agent",
+   "name": "agentcbom-demo-agent",
+   "version": "1.0.0"
+  }
+ },
+ "components": [
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "alg:X25519MLKEM768",
+   "name": "X25519MLKEM768",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "combiner",
+     "parameterSetIdentifier": "768",
+     "nistQuantumSecurityLevel": 3,
+     "classicalSecurityLevel": 128
+    }
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "alg:ML-KEM-768",
+   "name": "ML-KEM-768",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "kem",
+     "algorithmFamily": "ML-KEM",
+     "parameterSetIdentifier": "768",
+     "nistQuantumSecurityLevel": 3,
+     "cryptoFunctions": [
+      "keygen",
+      "encapsulate",
+      "decapsulate"
+     ]
+    }
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "alg:X25519",
+   "name": "X25519",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "key-agree",
+     "algorithmFamily": "ECDH",
+     "ellipticCurve": "other/Curve25519",
+     "nistQuantumSecurityLevel": 0,
+     "classicalSecurityLevel": 128,
+     "cryptoFunctions": [
+      "keygen",
+      "keyderive"
+     ]
+    }
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "alg:ECDH-secp256r1",
+   "name": "ECDH-secp256r1",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "key-agree",
+     "algorithmFamily": "ECDH",
+     "ellipticCurve": "secg/secp256r1",
+     "nistQuantumSecurityLevel": 0,
+     "classicalSecurityLevel": 128,
+     "cryptoFunctions": [
+      "keygen",
+      "keyderive"
+     ]
+    }
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "alg:ECDSA-P256-SHA256",
+   "name": "ECDSA-P256-SHA256",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "signature",
+     "algorithmFamily": "ECDSA",
+     "ellipticCurve": "nist/P-256",
+     "nistQuantumSecurityLevel": 0,
+     "classicalSecurityLevel": 128,
+     "cryptoFunctions": [
+      "sign",
+      "verify"
+     ]
+    }
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "alg:AES-256-GCM",
+   "name": "AES-256-GCM",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "ae",
+     "algorithmFamily": "AES",
+     "parameterSetIdentifier": "256",
+     "mode": "gcm",
+     "nistQuantumSecurityLevel": 5,
+     "cryptoFunctions": [
+      "encrypt",
+      "decrypt"
+     ]
+    }
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "alg:SHA-384",
+   "name": "SHA-384",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "hash",
+     "algorithmFamily": "SHA-2",
+     "parameterSetIdentifier": "384",
+     "nistQuantumSecurityLevel": 4,
+     "cryptoFunctions": [
+      "digest"
+     ]
+    }
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "tls:client-config",
+   "name": "TLS 1.3 client configuration",
+   "cryptoProperties": {
+    "assetType": "protocol",
+    "protocolProperties": {
+     "type": "tls",
+     "version": "1.3",
+     "cipherSuites": [
+      {
+       "name": "TLS_AES_256_GCM_SHA384",
+       "algorithms": [
+        "alg:AES-256-GCM",
+        "alg:SHA-384"
+       ],
+       "identifiers": [
+        "0x13",
+        "0x02"
+       ],
+       "tlsGroups": [
+        "X25519MLKEM768",
+        "X25519",
+        "secp256r1",
+        "MLKEM768"
+       ]
+      }
+     ],
+     "cryptoRefArray": [
+      "alg:X25519MLKEM768",
+      "alg:X25519",
+      "alg:ECDH-secp256r1",
+      "alg:ML-KEM-768",
+      "alg:ECDSA-P256-SHA256"
+     ]
+    }
+   },
+   "evidence": {
+    "identity": [
+     {
+      "field": "name",
+      "confidence": 0.8,
+      "methods": [
+       {
+        "technique": "manifest-analysis",
+        "confidence": 0.8,
+        "value": "openssl-agent.cnf Groups"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "services": [
+  {
+   "bom-ref": "svc:inference.lab",
+   "name": "inference.lab",
+   "endpoints": [
+    "https://inference.lab:8443/v1/chat"
+   ],
+   "properties": [
+    {
+     "name": "agentcbom:dependency:category",
+     "value": "declared"
+    }
+   ]
+  },
+  {
+   "bom-ref": "svc:search.lab",
+   "name": "search.lab",
+   "endpoints": [
+    "https://search.lab:8443/search"
+   ],
+   "properties": [
+    {
+     "name": "agentcbom:dependency:category",
+     "value": "declared"
+    }
+   ]
+  },
+  {
+   "bom-ref": "svc:geo.lab",
+   "name": "geo.lab",
+   "endpoints": [
+    "https://geo.lab:8443/geocode"
+   ],
+   "properties": [
+    {
+     "name": "agentcbom:dependency:category",
+     "value": "declared"
+    }
+   ]
+  },
+  {
+   "bom-ref": "svc:weather.lab",
+   "name": "weather.lab",
+   "endpoints": [
+    "https://weather.lab:8443/forecast"
+   ],
+   "properties": [
+    {
+     "name": "agentcbom:dependency:category",
+     "value": "declared"
+    }
+   ]
+  },
+  {
+   "bom-ref": "svc:docs-mcp.lab",
+   "name": "docs-mcp.lab",
+   "endpoints": [
+    "https://docs-mcp.lab:8443/mcp"
+   ],
+   "properties": [
+    {
+     "name": "agentcbom:dependency:category",
+     "value": "declared"
+    }
+   ]
+  },
+  {
+   "bom-ref": "svc:ledger-mcp.lab",
+   "name": "ledger-mcp.lab",
+   "endpoints": [
+    "https://ledger-mcp.lab:8443/mcp"
+   ],
+   "properties": [
+    {
+     "name": "agentcbom:dependency:category",
+     "value": "declared"
+    }
+   ]
+  },
+  {
+   "bom-ref": "svc:legacy.lab",
+   "name": "legacy.lab",
+   "endpoints": [
+    "http://legacy.lab:8080/quote"
+   ],
+   "properties": [
+    {
+     "name": "agentcbom:dependency:category",
+     "value": "declared"
+    }
+   ]
+  },
+  {
+   "bom-ref": "svc:egress.lab",
+   "name": "egress.lab",
+   "endpoints": [
+    "https://egress.lab:8443/translate",
+    "https://egress.lab:8443/kb",
+    "https://egress.lab:8443/kb2",
+    "https://egress.lab:8443/translate2"
+   ],
+   "properties": [
+    {
+     "name": "agentcbom:dependency:category",
+     "value": "declared"
+    }
+   ]
+  },
+  {
+   "bom-ref": "svc:maps.lab",
+   "name": "maps.lab",
+   "endpoints": [
+    "https://maps.lab:8443/geocode2"
+   ],
+   "properties": [
+    {
+     "name": "agentcbom:dependency:category",
+     "value": "declared"
+    }
+   ]
+  },
+  {
+   "bom-ref": "svc:delegate.lab",
+   "name": "delegate.lab",
+   "endpoints": [
+    "https://delegate.lab:8443/tasks"
+   ],
+   "properties": [
+    {
+     "name": "agentcbom:dependency:category",
+     "value": "declared"
+    }
+   ]
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "agent",
+   "dependsOn": [
+    "tls:client-config",
+    "svc:inference.lab",
+    "svc:search.lab",
+    "svc:geo.lab",
+    "svc:weather.lab",
+    "svc:docs-mcp.lab",
+    "svc:ledger-mcp.lab",
+    "svc:legacy.lab",
+    "svc:egress.lab",
+    "svc:maps.lab",
+    "svc:delegate.lab"
+   ]
+  },
+  {
+   "ref": "alg:X25519MLKEM768",
+   "dependsOn": [
+    "alg:ML-KEM-768",
+    "alg:X25519"
+   ]
+  },
+  {
+   "ref": "alg:ML-KEM-768",
+   "dependsOn": []
+  },
+  {
+   "ref": "alg:X25519",
+   "dependsOn": []
+  },
+  {
+   "ref": "tls:client-config",
+   "dependsOn": [
+    "alg:X25519MLKEM768",
+    "alg:X25519",
+    "alg:ECDH-secp256r1",
+    "alg:ML-KEM-768",
+    "alg:ECDSA-P256-SHA256"
+   ]
+  },
+  {
+   "ref": "alg:ECDH-secp256r1",
+   "dependsOn": []
+  },
+  {
+   "ref": "alg:ECDSA-P256-SHA256",
+   "dependsOn": []
+  },
+  {
+   "ref": "svc:inference.lab",
+   "dependsOn": []
+  },
+  {
+   "ref": "svc:search.lab",
+   "dependsOn": []
+  },
+  {
+   "ref": "svc:geo.lab",
+   "dependsOn": []
+  },
+  {
+   "ref": "svc:weather.lab",
+   "dependsOn": []
+  },
+  {
+   "ref": "svc:docs-mcp.lab",
+   "dependsOn": []
+  },
+  {
+   "ref": "svc:ledger-mcp.lab",
+   "dependsOn": []
+  },
+  {
+   "ref": "svc:legacy.lab",
+   "dependsOn": []
+  },
+  {
+   "ref": "svc:egress.lab",
+   "dependsOn": []
+  },
+  {
+   "ref": "svc:maps.lab",
+   "dependsOn": []
+  },
+  {
+   "ref": "svc:delegate.lab",
+   "dependsOn": []
+  }
+ ],
+ "externalReferences": [
+  {
+   "type": "bom",
+   "url": "urn:cdx:2e9b51ce-2b33-4b9f-9cbc-1e6bcfda5af8/1",
+   "comment": "software SBOM (cyclonedx-py)"
+  }
+ ]
+}

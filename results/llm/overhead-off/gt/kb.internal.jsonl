@@ -1,0 +1,10 @@
+{"ev":"conn","host":"kb.internal","conn":"127.0.0.1:48894->127.0.2.2:8443","t":1796158659.8843565,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"X25519MLKEM768","resumed":false}
+{"ev":"req","host":"kb.internal","conn":"127.0.0.1:48894->127.0.2.2:8443","t":1796158659.8844757,"path":"/kb","gt_exec":"L07-0006","gt_call":"L07-0006:1.0","via":"egress.lab","status":200}
+{"ev":"req","host":"kb.internal","conn":"127.0.0.1:48894->127.0.2.2:8443","t":1796158663.2710125,"path":"/kb","gt_exec":"L07-0007","gt_call":"L07-0007:1.0","via":"egress.lab","status":200}
+{"ev":"req","host":"kb.internal","conn":"127.0.0.1:48894->127.0.2.2:8443","t":1796158669.8744783,"path":"/kb","gt_exec":"L07-0008","gt_call":"L07-0008:1.2","via":"egress.lab","status":200}
+{"ev":"req","host":"kb.internal","conn":"127.0.0.1:48894->127.0.2.2:8443","t":1796158716.900745,"path":"/kb","gt_exec":"L07-0018","gt_call":"L07-0018:1.0","via":"egress.lab","status":200}
+{"ev":"req","host":"kb.internal","conn":"127.0.0.1:48894->127.0.2.2:8443","t":1796158720.6403873,"path":"/kb","gt_exec":"L07-0019","gt_call":"L07-0019:1.0","via":"egress.lab","status":200}
+{"ev":"req","host":"kb.internal","conn":"127.0.0.1:48894->127.0.2.2:8443","t":1796158727.109469,"path":"/kb","gt_exec":"L07-0020","gt_call":"L07-0020:1.2","via":"egress.lab","status":200}
+{"ev":"req","host":"kb.internal","conn":"127.0.0.1:48894->127.0.2.2:8443","t":1796158776.331215,"path":"/kb","gt_exec":"L07-0030","gt_call":"L07-0030:1.0","via":"egress.lab","status":200}
+{"ev":"req","host":"kb.internal","conn":"127.0.0.1:48894->127.0.2.2:8443","t":1796158779.8927877,"path":"/kb","gt_exec":"L07-0031","gt_call":"L07-0031:1.0","via":"egress.lab","status":200}
+{"ev":"req","host":"kb.internal","conn":"127.0.0.1:48894->127.0.2.2:8443","t":1796158786.0917237,"path":"/kb","gt_exec":"L07-0032","gt_call":"L07-0032:1.2","via":"egress.lab","status":200}

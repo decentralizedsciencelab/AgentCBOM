@@ -1,0 +1,11 @@
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796156633.733964, "backend_peer_port": 45586, "gt_exec": "e003-00000", "gt_call": "e003-00000:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796156633.7641973, "backend_peer_port": 45586, "gt_exec": "e003-00000", "gt_call": "e003-00000:2.0", "mcp_method": "tools/list", "mcp_name": null}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796156634.4089463, "backend_peer_port": 45594, "gt_exec": "e003-00021", "gt_call": "e003-00021:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796156634.6282604, "backend_peer_port": 45606, "gt_exec": "e003-00028", "gt_call": "e003-00028:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796156636.1033626, "backend_peer_port": 45610, "gt_exec": "e003-00063", "gt_call": "e003-00063:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796156637.21056, "backend_peer_port": 45614, "gt_exec": "e003-00084", "gt_call": "e003-00084:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796156641.7273455, "backend_peer_port": 32978, "gt_exec": "e003-00203", "gt_call": "e003-00203:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796156642.077929, "backend_peer_port": 32980, "gt_exec": "e003-00210", "gt_call": "e003-00210:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796156642.2224221, "backend_peer_port": 32994, "gt_exec": "e003-00217", "gt_call": "e003-00217:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796156643.1461356, "backend_peer_port": 33006, "gt_exec": "e003-00238", "gt_call": "e003-00238:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}
+{"ev": "req", "host": "docs-mcp.lab", "t": 1796156643.546211, "backend_peer_port": 33010, "gt_exec": "e003-00245", "gt_call": "e003-00245:2.0", "mcp_method": "tools/call", "mcp_name": "lookup"}

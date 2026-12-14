@@ -1,0 +1,11 @@
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796155793.5229983, "backend_peer_port": 44122, "gt_exec": "e001-00035", "gt_call": "e001-00035:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796155793.5736098, "backend_peer_port": 44128, "gt_exec": "e001-00035", "gt_call": "e001-00035:1.0", "mcp_method": "tools/list", "mcp_name": null}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796155793.834783, "backend_peer_port": 44140, "gt_exec": "e001-00063", "gt_call": "e001-00063:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796155793.9569678, "backend_peer_port": 44152, "gt_exec": "e001-00077", "gt_call": "e001-00077:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796155794.011653, "backend_peer_port": 44166, "gt_exec": "e001-00084", "gt_call": "e001-00084:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796155794.1829197, "backend_peer_port": 44174, "gt_exec": "e001-00098", "gt_call": "e001-00098:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796155794.372912, "backend_peer_port": 44176, "gt_exec": "e001-00119", "gt_call": "e001-00119:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796155794.848541, "backend_peer_port": 44186, "gt_exec": "e001-00168", "gt_call": "e001-00168:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796155795.1506681, "backend_peer_port": 44196, "gt_exec": "e001-00196", "gt_call": "e001-00196:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796155795.5001457, "backend_peer_port": 44200, "gt_exec": "e001-00231", "gt_call": "e001-00231:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796155796.055597, "backend_peer_port": 44208, "gt_exec": "e001-00280", "gt_call": "e001-00280:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}

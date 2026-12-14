@@ -1,0 +1,27 @@
+{
+ "variant": "nodrain",
+ "seed": 3,
+ "t_up_s": 15.0,
+ "t_drain_s": null,
+ "t_end_s": 45.0,
+ "tasks": "travel,translate,research,kb",
+ "concurrency": 4,
+ "pace_ms": 200,
+ "max_conn": 8,
+ "agent": "CPython 3.15.2",
+ "upgraded": [
+  "weather.lab",
+  "translate.internal"
+ ],
+ "events": [
+  {
+   "what": "upgrade",
+   "t": 1796169261.8098433
+  }
+ ],
+ "t0": 1796169246.8053565,
+ "agent_summary": {
+  "executions": 856,
+  "wall_s": 45.125
+ }
+}

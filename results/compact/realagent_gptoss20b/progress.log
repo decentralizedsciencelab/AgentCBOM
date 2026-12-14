@@ -1,0 +1,8 @@
+19:20:02 smoke s1 ok 61s n=15 fhF1=1.0 dsF1=1.0 invalid=0 falseReady=0
+DONE
+19:27:42 main s1 ok 460s n=120 fhF1=0.9985 dsF1=1.0 invalid=0 falseReady=0
+19:35:35 main s2 ok 473s n=120 fhF1=0.9966 dsF1=1.0 invalid=0 falseReady=0
+19:44:59 main s3 ok 563s n=120 fhF1=0.9953 dsF1=1.0 invalid=0 falseReady=0
+19:52:50 main s4 ok 472s n=120 fhF1=0.9951 dsF1=1.0 invalid=0 falseReady=0
+20:01:22 main s5 ok 512s n=120 fhF1=0.9978 dsF1=1.0 invalid=0 falseReady=0
+DONE

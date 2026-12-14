@@ -1,0 +1,16 @@
+{"ev":"conn","host":"docs-mcp.lab","conn":"127.0.0.10:51715->127.0.1.6:8443","t":1796156055.3636484,"backend_local_port":40648,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"X25519MLKEM768","resumed":false}
+{"ev":"close","host":"docs-mcp.lab","conn":"127.0.0.10:51715->127.0.1.6:8443","t":1796156055.588}
+{"ev":"conn","host":"docs-mcp.lab","conn":"127.0.0.10:39933->127.0.1.6:8443","t":1796156055.6034145,"backend_local_port":40654,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"X25519MLKEM768","resumed":false}
+{"ev":"close","host":"docs-mcp.lab","conn":"127.0.0.10:39933->127.0.1.6:8443","t":1796156055.8212864}
+{"ev":"conn","host":"docs-mcp.lab","conn":"127.0.0.10:56799->127.0.1.6:8443","t":1796156055.8308961,"backend_local_port":40662,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"X25519MLKEM768","resumed":false}
+{"ev":"close","host":"docs-mcp.lab","conn":"127.0.0.10:56799->127.0.1.6:8443","t":1796156056.4155562}
+{"ev":"conn","host":"docs-mcp.lab","conn":"127.0.0.10:54321->127.0.1.6:8443","t":1796156056.4252427,"backend_local_port":40664,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"X25519MLKEM768","resumed":false}
+{"ev":"close","host":"docs-mcp.lab","conn":"127.0.0.10:54321->127.0.1.6:8443","t":1796156056.7546868}
+{"ev":"conn","host":"docs-mcp.lab","conn":"127.0.0.10:46165->127.0.1.6:8443","t":1796156056.7628827,"backend_local_port":40668,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"X25519MLKEM768","resumed":false}
+{"ev":"close","host":"docs-mcp.lab","conn":"127.0.0.10:46165->127.0.1.6:8443","t":1796156057.053166}
+{"ev":"conn","host":"docs-mcp.lab","conn":"127.0.0.10:60477->127.0.1.6:8443","t":1796156057.078788,"backend_local_port":40676,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"X25519MLKEM768","resumed":false}
+{"ev":"close","host":"docs-mcp.lab","conn":"127.0.0.10:60477->127.0.1.6:8443","t":1796156057.2465222}
+{"ev":"conn","host":"docs-mcp.lab","conn":"127.0.0.10:55057->127.0.1.6:8443","t":1796156057.2562158,"backend_local_port":40684,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"X25519MLKEM768","resumed":false}
+{"ev":"close","host":"docs-mcp.lab","conn":"127.0.0.10:55057->127.0.1.6:8443","t":1796156057.5284653}
+{"ev":"conn","host":"docs-mcp.lab","conn":"127.0.0.10:43341->127.0.1.6:8443","t":1796156057.5385869,"backend_local_port":40698,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"X25519MLKEM768","resumed":false}
+{"ev":"close","host":"docs-mcp.lab","conn":"127.0.0.10:43341->127.0.1.6:8443","t":1796156057.9479008}

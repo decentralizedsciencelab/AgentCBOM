@@ -1,0 +1,8 @@
+{"ev":"conn","host":"geo.lab","conn":"127.0.0.10:43235->127.0.1.4:8443","t":1796158633.3870828,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"X25519MLKEM768","resumed":false}
+{"ev":"req","host":"geo.lab","conn":"127.0.0.10:43235->127.0.1.4:8443","t":1796158633.3877985,"path":"/geocode","gt_exec":"L07-0000","gt_call":"L07-0000:1.0","via":null,"status":200}
+{"ev":"req","host":"geo.lab","conn":"127.0.0.10:43235->127.0.1.4:8443","t":1796158669.8624618,"path":"/geocode","gt_exec":"L07-0008","gt_call":"L07-0008:1.0","via":null,"status":200}
+{"ev":"req","host":"geo.lab","conn":"127.0.0.10:43235->127.0.1.4:8443","t":1796158691.0091462,"path":"/geocode","gt_exec":"L07-0012","gt_call":"L07-0012:1.0","via":null,"status":200}
+{"ev":"req","host":"geo.lab","conn":"127.0.0.10:43235->127.0.1.4:8443","t":1796158727.1058247,"path":"/geocode","gt_exec":"L07-0020","gt_call":"L07-0020:1.0","via":null,"status":200}
+{"ev":"req","host":"geo.lab","conn":"127.0.0.10:43235->127.0.1.4:8443","t":1796158750.0610898,"path":"/geocode","gt_exec":"L07-0024","gt_call":"L07-0024:1.0","via":null,"status":200}
+{"ev":"req","host":"geo.lab","conn":"127.0.0.10:43235->127.0.1.4:8443","t":1796158786.0877316,"path":"/geocode","gt_exec":"L07-0032","gt_call":"L07-0032:1.0","via":null,"status":200}
+{"ev":"close","host":"geo.lab","conn":"127.0.0.10:43235->127.0.1.4:8443","t":1796158807.2213044}

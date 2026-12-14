@@ -1,0 +1,14 @@
+{"ev":"conn","host":"ledger-mcp.lab","conn":"127.0.0.10:49185->127.0.1.8:8443","t":1796156124.213142,"backend_local_port":36356,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"x25519","resumed":false}
+{"ev":"close","host":"ledger-mcp.lab","conn":"127.0.0.10:49185->127.0.1.8:8443","t":1796156124.394179}
+{"ev":"conn","host":"ledger-mcp.lab","conn":"127.0.0.10:58331->127.0.1.8:8443","t":1796156124.4704235,"backend_local_port":36362,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"x25519","resumed":false}
+{"ev":"close","host":"ledger-mcp.lab","conn":"127.0.0.10:58331->127.0.1.8:8443","t":1796156124.8385122}
+{"ev":"conn","host":"ledger-mcp.lab","conn":"127.0.0.10:35047->127.0.1.8:8443","t":1796156125.0167718,"backend_local_port":36378,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"x25519","resumed":false}
+{"ev":"close","host":"ledger-mcp.lab","conn":"127.0.0.10:35047->127.0.1.8:8443","t":1796156125.2782054}
+{"ev":"conn","host":"ledger-mcp.lab","conn":"127.0.0.10:53147->127.0.1.8:8443","t":1796156125.3130248,"backend_local_port":36388,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"x25519","resumed":false}
+{"ev":"close","host":"ledger-mcp.lab","conn":"127.0.0.10:53147->127.0.1.8:8443","t":1796156125.5462685}
+{"ev":"conn","host":"ledger-mcp.lab","conn":"127.0.0.10:57241->127.0.1.8:8443","t":1796156125.627803,"backend_local_port":36402,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"x25519","resumed":false}
+{"ev":"close","host":"ledger-mcp.lab","conn":"127.0.0.10:57241->127.0.1.8:8443","t":1796156125.7831347}
+{"ev":"conn","host":"ledger-mcp.lab","conn":"127.0.0.10:42779->127.0.1.8:8443","t":1796156125.8435636,"backend_local_port":36418,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"x25519","resumed":false}
+{"ev":"close","host":"ledger-mcp.lab","conn":"127.0.0.10:42779->127.0.1.8:8443","t":1796156126.1008327}
+{"ev":"conn","host":"ledger-mcp.lab","conn":"127.0.0.10:46507->127.0.1.8:8443","t":1796156126.1163995,"backend_local_port":36422,"tls":true,"version":"TLSv1.3","cipher":"TLS_AES_256_GCM_SHA384","group":"x25519","resumed":false}
+{"ev":"close","host":"ledger-mcp.lab","conn":"127.0.0.10:46507->127.0.1.8:8443","t":1796156126.273902}

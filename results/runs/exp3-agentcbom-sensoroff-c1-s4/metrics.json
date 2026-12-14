@@ -1,0 +1,30 @@
+{
+ "name": "exp3-agentcbom-sensoroff-c1",
+ "seed": 4,
+ "n": 300,
+ "concurrency": 1,
+ "config": {
+  "c": 1,
+  "tracing": "agentcbom",
+  "tb": {
+   "sensor": false
+  },
+  "evaluate_it": false,
+  "py": ".venv314"
+ },
+ "netns": false,
+ "wall_s": 2.734,
+ "latency": {
+  "n": 300,
+  "mean_ms": 9.041160742441813,
+  "p50_ms": 8.038759231567383,
+  "p95_ms": 16.36981964111328,
+  "errors": 0
+ },
+ "sensor_cpu_s": null,
+ "telemetry_bytes": {
+  "spans": 1934295,
+  "sensor": 0,
+  "evidence": 41327
+ }
+}

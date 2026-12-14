@@ -1,0 +1,1153 @@
+{
+ "name": "main-s1",
+ "seed": 1,
+ "n": 120,
+ "concurrency": 8,
+ "wall_s": 140.2210192680359,
+ "config": {
+  "temperature": 0.7,
+  "llm_fail_p": 0.05,
+  "py": ".venvlc315",
+  "framework": "langchain create_agent",
+  "subagent": "langchain create_agent (testbed/subagent.py, .venvlc315)"
+ },
+ "sensor_cpu_s": 0.52,
+ "behaviour": {
+  "executions": 120,
+  "errors": 0,
+  "error_kinds": {},
+  "no_tool_call": 0,
+  "delegation_required": 48,
+  "delegation_required_not_delegated": 0,
+  "delegated": 48,
+  "delegated_unprompted": 0,
+  "public_fetch_required": 32,
+  "public_fetch_required_not_fetched": 0,
+  "model_calls": 292,
+  "tool_calls": 248,
+  "tool_call_counts": {
+   "price_quote": 23,
+   "kb_search": 19,
+   "docs_lookup": 16,
+   "archive_fetch": 9,
+   "ask_research_agent": 64,
+   "web_search": 24,
+   "account_balance": 24,
+   "fetch_public_page": 41,
+   "geocode": 16,
+   "weather_forecast": 12
+  },
+  "tool_errors": {},
+  "fallback_executions": 16,
+  "tokens_in": 290451,
+  "tokens_out": 13460,
+  "latency_s_mean": 8.674703385432561
+ },
+ "subagent": {
+  "delegated_requests": 64,
+  "errors": 0,
+  "no_tool_call": 2,
+  "tool_call_counts": {
+   "translate_text": 35,
+   "kb_lookup": 28
+  },
+  "upstream_requests": {
+   "inference.lab": 127,
+   "translate.internal": 35,
+   "kb.internal": 28,
+   "inference-fallback.lab": 7
+  }
+ },
+ "public_gt": {
+  "connections": 41,
+  "connections_with_server_hello": 41,
+  "requests": 41,
+  "requests_without_connection": 0,
+  "groups": {
+   "www.ietf.org|0x11ec": 3,
+   "www.gnu.org|0x001d": 5,
+   "example.com|0x11ec": 4,
+   "www.wikipedia.org|0x11ec": 6,
+   "github.com|0x001d": 8,
+   "www.python.org|0x11ec": 7,
+   "www.debian.org|0x11ec": 8
+  },
+  "header_names_sent_to_public_hosts": [
+   "accept",
+   "accept-encoding",
+   "connection",
+   "host",
+   "user-agent"
+  ],
+  "user_agents_sent": [
+   "generic-http-client/1.0"
+  ]
+ },
+ "eval": {
+  "workload": {
+   "executions": 120,
+   "label_counts": {
+    "pq": 45,
+    "exposed": 75
+   },
+   "exposed_share": 0.625,
+   "segment_categories": {
+    "pq-pure": 10,
+    "pq-hybrid": 634,
+    "quantum-vulnerable": 110,
+    "cleartext": 23
+   },
+   "distinct_profiles": 55
+  },
+  "methods": {
+   "AgentCBOM": {
+    "attribution_all": {
+     "pred": 674,
+     "gt": 675,
+     "tp": 672,
+     "precision": 0.997,
+     "recall": 0.9956,
+     "f1": 0.9963
+    },
+    "attribution_first_hop": {
+     "pred": 538,
+     "gt": 539,
+     "tp": 536,
+     "precision": 0.9963,
+     "recall": 0.9944,
+     "f1": 0.9954
+    },
+    "attribution_downstream": {
+     "pred": 136,
+     "gt": 136,
+     "tp": 136,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "request_first_hop": {
+     "gt": 561,
+     "pred": 562,
+     "recall": 0.9947,
+     "precision": 0.9947,
+     "recall_correct_class": 0.9947
+    },
+    "request_downstream": {
+     "gt": 216,
+     "pred": 216,
+     "recall": 1.0,
+     "precision": 1.0,
+     "recall_correct_class": 1.0
+    },
+    "unmatched_instances": 1,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 0.9956,
+    "correct_completeness": 0.9956,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 1.0,
+    "exposure_recall": 1.0,
+    "false_pq_claims": 0,
+    "pq_claims": 44,
+    "pq_claim_recall": 0.9778,
+    "false_ready_claims": 0,
+    "ready_claims": 34,
+    "ready_claim_recall": 0.7556,
+    "unverified_share": 0.0083,
+    "label_confusion": {
+     "pq->pq-boundary-complete": 34,
+     "exposed->exposed": 75,
+     "pq->pq-observed": 10,
+     "pq->unverified": 1
+    },
+    "boundary_complete_claims": 67,
+    "boundary_complete_precision": 1.0,
+    "low_confidence_segments": 23,
+    "low_confidence_carriage_correct": 21,
+    "exposed_low_basis": 7,
+    "orphan_traces": 0
+   },
+   "A1-first-hop": {
+    "attribution_all": {
+     "pred": 538,
+     "gt": 675,
+     "tp": 536,
+     "precision": 0.9963,
+     "recall": 0.7941,
+     "f1": 0.8838
+    },
+    "attribution_first_hop": {
+     "pred": 538,
+     "gt": 539,
+     "tp": 536,
+     "precision": 0.9963,
+     "recall": 0.9944,
+     "f1": 0.9954
+    },
+    "attribution_downstream": {
+     "pred": 0,
+     "gt": 136,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "request_first_hop": {
+     "gt": 561,
+     "pred": 562,
+     "recall": 0.9947,
+     "precision": 0.9947,
+     "recall_correct_class": 0.9947
+    },
+    "request_downstream": {
+     "gt": 216,
+     "pred": 0,
+     "recall": 0.0,
+     "precision": null,
+     "recall_correct_class": 0.0
+    },
+    "unmatched_instances": 1,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 0.7941,
+    "correct_completeness": 0.7941,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 1.0,
+    "exposure_recall": 0.7467,
+    "false_pq_claims": 0,
+    "pq_claims": 22,
+    "pq_claim_recall": 0.4889,
+    "false_ready_claims": 0,
+    "ready_claims": 14,
+    "ready_claim_recall": 0.3111,
+    "unverified_share": 0.35,
+    "label_confusion": {
+     "pq->pq-boundary-complete": 14,
+     "exposed->exposed": 56,
+     "exposed->unverified": 19,
+     "pq->unverified": 23,
+     "pq->pq-observed": 8
+    },
+    "boundary_complete_claims": 24,
+    "boundary_complete_precision": 1.0,
+    "low_confidence_segments": 23,
+    "low_confidence_carriage_correct": 21,
+    "exposed_low_basis": 7,
+    "orphan_traces": 0
+   },
+   "A2-no-transport-id": {
+    "attribution_all": {
+     "pred": 680,
+     "gt": 675,
+     "tp": 368,
+     "precision": 0.5412,
+     "recall": 0.5452,
+     "f1": 0.5432
+    },
+    "attribution_first_hop": {
+     "pred": 544,
+     "gt": 539,
+     "tp": 232,
+     "precision": 0.4265,
+     "recall": 0.4304,
+     "f1": 0.4284
+    },
+    "attribution_downstream": {
+     "pred": 136,
+     "gt": 136,
+     "tp": 136,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "request_first_hop": {
+     "gt": 561,
+     "pred": 562,
+     "recall": 0.4278,
+     "precision": 0.4324,
+     "recall_correct_class": 0.4278
+    },
+    "request_downstream": {
+     "gt": 216,
+     "pred": 216,
+     "recall": 1.0,
+     "precision": 1.0,
+     "recall_correct_class": 1.0
+    },
+    "unmatched_instances": 1,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 0.5452,
+    "correct_completeness": 0.5452,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 1.0,
+    "exposure_recall": 1.0,
+    "false_pq_claims": 0,
+    "pq_claims": 0,
+    "pq_claim_recall": 0.0,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "ready_claim_recall": 0.0,
+    "unverified_share": 0.375,
+    "label_confusion": {
+     "pq->unverified": 45,
+     "exposed->exposed": 75
+    },
+    "boundary_complete_claims": 0,
+    "boundary_complete_precision": null,
+    "low_confidence_segments": 562,
+    "low_confidence_carriage_correct": 246,
+    "exposed_low_basis": 45,
+    "orphan_traces": 0
+   },
+   "A3-no-sensor": {
+    "attribution_all": {
+     "pred": 653,
+     "gt": 675,
+     "tp": 652,
+     "precision": 0.9985,
+     "recall": 0.9659,
+     "f1": 0.9819
+    },
+    "attribution_first_hop": {
+     "pred": 517,
+     "gt": 539,
+     "tp": 516,
+     "precision": 0.9981,
+     "recall": 0.9573,
+     "f1": 0.9773
+    },
+    "attribution_downstream": {
+     "pred": 136,
+     "gt": 136,
+     "tp": 136,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "request_first_hop": {
+     "gt": 561,
+     "pred": 539,
+     "recall": 0.959,
+     "precision": 0.9981,
+     "recall_correct_class": 0.959
+    },
+    "request_downstream": {
+     "gt": 216,
+     "pred": 216,
+     "recall": 1.0,
+     "precision": 1.0,
+     "recall_correct_class": 1.0
+    },
+    "unmatched_instances": 1,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 0.9659,
+    "correct_completeness": 0.9659,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 1.0,
+    "exposure_recall": 0.9067,
+    "false_pq_claims": 0,
+    "pq_claims": 44,
+    "pq_claim_recall": 0.9778,
+    "false_ready_claims": 0,
+    "ready_claims": 34,
+    "ready_claim_recall": 0.7556,
+    "unverified_share": 0.0667,
+    "label_confusion": {
+     "pq->pq-boundary-complete": 34,
+     "exposed->exposed": 68,
+     "pq->pq-observed": 10,
+     "exposed->unverified": 7,
+     "pq->unverified": 1
+    },
+    "boundary_complete_claims": 67,
+    "boundary_complete_precision": 1.0,
+    "low_confidence_segments": 0,
+    "low_confidence_carriage_correct": 0,
+    "exposed_low_basis": 0,
+    "orphan_traces": 0
+   },
+   "A5-ungated": {
+    "attribution_all": {
+     "pred": 674,
+     "gt": 675,
+     "tp": 672,
+     "precision": 0.997,
+     "recall": 0.9956,
+     "f1": 0.9963
+    },
+    "attribution_first_hop": {
+     "pred": 538,
+     "gt": 539,
+     "tp": 536,
+     "precision": 0.9963,
+     "recall": 0.9944,
+     "f1": 0.9954
+    },
+    "attribution_downstream": {
+     "pred": 136,
+     "gt": 136,
+     "tp": 136,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "request_first_hop": {
+     "gt": 561,
+     "pred": 562,
+     "recall": 0.9947,
+     "precision": 0.9947,
+     "recall_correct_class": 0.9947
+    },
+    "request_downstream": {
+     "gt": 216,
+     "pred": 216,
+     "recall": 1.0,
+     "precision": 1.0,
+     "recall_correct_class": 1.0
+    },
+    "unmatched_instances": 1,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 0.9956,
+    "correct_completeness": 0.9956,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 1.0,
+    "exposure_recall": 1.0,
+    "false_pq_claims": 0,
+    "pq_claims": 44,
+    "pq_claim_recall": 0.9778,
+    "false_ready_claims": 0,
+    "ready_claims": 34,
+    "ready_claim_recall": 0.7556,
+    "unverified_share": 0.0083,
+    "label_confusion": {
+     "pq->pq-boundary-complete": 34,
+     "exposed->exposed": 75,
+     "pq->pq-observed": 10,
+     "pq->unverified": 1
+    },
+    "boundary_complete_claims": 88,
+    "boundary_complete_precision": 0.9773,
+    "low_confidence_segments": 23,
+    "low_confidence_carriage_correct": 21,
+    "exposed_low_basis": 0,
+    "orphan_traces": 0
+   },
+   "B3": {
+    "attribution_all": {
+     "pred": 544,
+     "gt": 675,
+     "tp": 232,
+     "precision": 0.4265,
+     "recall": 0.3437,
+     "f1": 0.3806
+    },
+    "attribution_first_hop": {
+     "pred": 544,
+     "gt": 539,
+     "tp": 232,
+     "precision": 0.4265,
+     "recall": 0.4304,
+     "f1": 0.4284
+    },
+    "attribution_downstream": {
+     "pred": 0,
+     "gt": 136,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "request_first_hop": {
+     "gt": 561,
+     "pred": 562,
+     "recall": 0.4278,
+     "precision": 0.4324,
+     "recall_correct_class": 0.4278
+    },
+    "request_downstream": {
+     "gt": 216,
+     "pred": 0,
+     "recall": 0.0,
+     "precision": null,
+     "recall_correct_class": 0.0
+    },
+    "unmatched_instances": 1,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 0.3437,
+    "correct_completeness": 0.3437,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 1.0,
+    "exposure_recall": 0.7467,
+    "false_pq_claims": 0,
+    "pq_claims": 23,
+    "pq_claim_recall": 0.5111,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "ready_claim_recall": 0.0,
+    "unverified_share": 0.3417,
+    "label_confusion": {
+     "pq->pq-observed": 23,
+     "exposed->exposed": 56,
+     "exposed->unverified": 19,
+     "pq->unverified": 22
+    },
+    "boundary_complete_claims": 0,
+    "boundary_complete_precision": null,
+    "low_confidence_segments": 562,
+    "low_confidence_carriage_correct": 246,
+    "exposed_low_basis": 0,
+    "orphan_traces": 0
+   },
+   "B3+": {
+    "attribution_all": {
+     "pred": 810,
+     "gt": 675,
+     "tp": 368,
+     "precision": 0.4543,
+     "recall": 0.5452,
+     "f1": 0.4956
+    },
+    "attribution_first_hop": {
+     "pred": 544,
+     "gt": 539,
+     "tp": 232,
+     "precision": 0.4265,
+     "recall": 0.4304,
+     "f1": 0.4284
+    },
+    "attribution_downstream": {
+     "pred": 266,
+     "gt": 136,
+     "tp": 136,
+     "precision": 0.5113,
+     "recall": 1.0,
+     "f1": 0.6766
+    },
+    "request_first_hop": {
+     "gt": 561,
+     "pred": 562,
+     "recall": 0.4278,
+     "precision": 0.4324,
+     "recall_correct_class": 0.4278
+    },
+    "request_downstream": {
+     "gt": 216,
+     "pred": 512,
+     "recall": 1.0,
+     "precision": 0.5312,
+     "recall_correct_class": 1.0
+    },
+    "unmatched_instances": 1,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 0.5452,
+    "correct_completeness": 0.5452,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 0.8929,
+    "exposure_recall": 1.0,
+    "false_pq_claims": 0,
+    "pq_claims": 36,
+    "pq_claim_recall": 0.8,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "ready_claim_recall": 0.0,
+    "unverified_share": 0.0,
+    "label_confusion": {
+     "pq->pq-observed": 36,
+     "exposed->exposed": 75,
+     "pq->exposed": 9
+    },
+    "boundary_complete_claims": 0,
+    "boundary_complete_precision": null,
+    "low_confidence_segments": 1074,
+    "low_confidence_carriage_correct": 548,
+    "exposed_low_basis": 0,
+    "orphan_traces": 0
+   },
+   "B4b-otel-tls": {
+    "attribution_all": {
+     "pred": 653,
+     "gt": 675,
+     "tp": 652,
+     "precision": 0.9985,
+     "recall": 0.9659,
+     "f1": 0.9819
+    },
+    "attribution_first_hop": {
+     "pred": 517,
+     "gt": 539,
+     "tp": 516,
+     "precision": 0.9981,
+     "recall": 0.9573,
+     "f1": 0.9773
+    },
+    "attribution_downstream": {
+     "pred": 136,
+     "gt": 136,
+     "tp": 136,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "request_first_hop": {
+     "gt": 561,
+     "pred": 539,
+     "recall": 0.959,
+     "precision": 0.9981,
+     "recall_correct_class": 0.959
+    },
+    "request_downstream": {
+     "gt": 216,
+     "pred": 216,
+     "recall": 1.0,
+     "precision": 1.0,
+     "recall_correct_class": 1.0
+    },
+    "unmatched_instances": 1,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 0.9659,
+    "correct_completeness": 0.9659,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 1.0,
+    "exposure_recall": 0.9067,
+    "false_pq_claims": 7,
+    "pq_claims": 52,
+    "pq_claim_recall": 1.0,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "ready_claim_recall": 0.0,
+    "unverified_share": 0.0,
+    "label_confusion": {
+     "pq->pq-observed": 45,
+     "exposed->exposed": 68,
+     "exposed->pq-observed": 7
+    },
+    "boundary_complete_claims": 0,
+    "boundary_complete_precision": null,
+    "low_confidence_segments": 0,
+    "low_confidence_carriage_correct": 0,
+    "exposed_low_basis": 0
+   },
+   "B2a": {
+    "attribution_all": {
+     "pred": 3451,
+     "gt": 675,
+     "tp": 444,
+     "precision": 0.1287,
+     "recall": 0.6578,
+     "f1": 0.2152
+    },
+    "attribution_first_hop": {
+     "pred": 3451,
+     "gt": 539,
+     "tp": 444,
+     "precision": 0.1287,
+     "recall": 0.8237,
+     "f1": 0.2226
+    },
+    "attribution_downstream": {
+     "pred": 0,
+     "gt": 136,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "request_first_hop": null,
+    "request_downstream": null,
+    "unmatched_instances": 8,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 0.6578,
+    "correct_completeness": 0.6578,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 0.6303,
+    "exposure_recall": 1.0,
+    "false_pq_claims": 0,
+    "pq_claims": 0,
+    "pq_claim_recall": 0.0,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "ready_claim_recall": 0.0,
+    "unverified_share": 0.0083,
+    "label_confusion": {
+     "pq->exposed": 44,
+     "pq->unverified": 1,
+     "exposed->exposed": 75
+    }
+   },
+   "B2b": {
+    "attribution_all": {
+     "pred": 4340,
+     "gt": 675,
+     "tp": 539,
+     "precision": 0.1242,
+     "recall": 0.7985,
+     "f1": 0.215
+    },
+    "attribution_first_hop": {
+     "pred": 4340,
+     "gt": 539,
+     "tp": 539,
+     "precision": 0.1242,
+     "recall": 1.0,
+     "f1": 0.2209
+    },
+    "attribution_downstream": {
+     "pred": 0,
+     "gt": 136,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "request_first_hop": null,
+    "request_downstream": null,
+    "unmatched_instances": 8,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 0.7985,
+    "correct_completeness": 0.7985,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 0.6303,
+    "exposure_recall": 1.0,
+    "false_pq_claims": 0,
+    "pq_claims": 0,
+    "pq_claim_recall": 0.0,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "ready_claim_recall": 0.0,
+    "unverified_share": 0.0083,
+    "label_confusion": {
+     "pq->exposed": 44,
+     "pq->unverified": 1,
+     "exposed->exposed": 75
+    }
+   },
+   "B2a+": {
+    "attribution_all": {
+     "pred": 4144,
+     "gt": 675,
+     "tp": 580,
+     "precision": 0.14,
+     "recall": 0.8593,
+     "f1": 0.2407
+    },
+    "attribution_first_hop": {
+     "pred": 3451,
+     "gt": 539,
+     "tp": 444,
+     "precision": 0.1287,
+     "recall": 0.8237,
+     "f1": 0.2226
+    },
+    "attribution_downstream": {
+     "pred": 693,
+     "gt": 136,
+     "tp": 136,
+     "precision": 0.1962,
+     "recall": 1.0,
+     "f1": 0.3281
+    },
+    "request_first_hop": null,
+    "request_downstream": null,
+    "unmatched_instances": 8,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 0.8593,
+    "correct_completeness": 0.8593,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 0.625,
+    "exposure_recall": 1.0,
+    "false_pq_claims": 0,
+    "pq_claims": 0,
+    "pq_claim_recall": 0.0,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "ready_claim_recall": 0.0,
+    "unverified_share": 0.0,
+    "label_confusion": {
+     "pq->exposed": 45,
+     "exposed->exposed": 75
+    }
+   },
+   "B2b+": {
+    "attribution_all": {
+     "pred": 5033,
+     "gt": 675,
+     "tp": 675,
+     "precision": 0.1341,
+     "recall": 1.0,
+     "f1": 0.2365
+    },
+    "attribution_first_hop": {
+     "pred": 4340,
+     "gt": 539,
+     "tp": 539,
+     "precision": 0.1242,
+     "recall": 1.0,
+     "f1": 0.2209
+    },
+    "attribution_downstream": {
+     "pred": 693,
+     "gt": 136,
+     "tp": 136,
+     "precision": 0.1962,
+     "recall": 1.0,
+     "f1": 0.3281
+    },
+    "request_first_hop": null,
+    "request_downstream": null,
+    "unmatched_instances": 8,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 1.0,
+    "correct_completeness": 1.0,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 0.625,
+    "exposure_recall": 1.0,
+    "false_pq_claims": 0,
+    "pq_claims": 0,
+    "pq_claim_recall": 0.0,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "ready_claim_recall": 0.0,
+    "unverified_share": 0.0,
+    "label_confusion": {
+     "pq->exposed": 45,
+     "exposed->exposed": 75
+    }
+   },
+   "A4-host-scoped": {
+    "attribution_all": {
+     "pred": 0,
+     "gt": 675,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "attribution_first_hop": {
+     "pred": 0,
+     "gt": 539,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "attribution_downstream": {
+     "pred": 0,
+     "gt": 136,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "request_first_hop": null,
+    "request_downstream": null,
+    "unmatched_instances": 0,
+    "classification_accuracy": null,
+    "classification_errors": 0,
+    "evidence_completeness": 0.0,
+    "correct_completeness": 0.0,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 0.625,
+    "exposure_recall": 1.0,
+    "false_pq_claims": 0,
+    "pq_claims": 0,
+    "pq_claim_recall": 0.0,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "ready_claim_recall": 0.0,
+    "unverified_share": 0.0,
+    "label_confusion": {
+     "pq->exposed": 45,
+     "exposed->exposed": 75
+    }
+   },
+   "B1-static-optimistic": {
+    "attribution_all": {
+     "pred": 0,
+     "gt": 675,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "attribution_first_hop": {
+     "pred": 0,
+     "gt": 539,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "attribution_downstream": {
+     "pred": 0,
+     "gt": 136,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "request_first_hop": null,
+    "request_downstream": null,
+    "unmatched_instances": 0,
+    "classification_accuracy": null,
+    "classification_errors": 0,
+    "evidence_completeness": 0.0,
+    "correct_completeness": 0.0,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": null,
+    "exposure_recall": 0.0,
+    "false_pq_claims": 75,
+    "pq_claims": 120,
+    "pq_claim_recall": 1.0,
+    "false_ready_claims": 75,
+    "ready_claims": 120,
+    "ready_claim_recall": 1.0,
+    "unverified_share": 0.0,
+    "label_confusion": {
+     "pq->pq-ready-static": 45,
+     "exposed->pq-ready-static": 75
+    }
+   },
+   "B1-static-conservative": {
+    "attribution_all": {
+     "pred": 0,
+     "gt": 675,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "attribution_first_hop": {
+     "pred": 0,
+     "gt": 539,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "attribution_downstream": {
+     "pred": 0,
+     "gt": 136,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "request_first_hop": null,
+    "request_downstream": null,
+    "unmatched_instances": 0,
+    "classification_accuracy": null,
+    "classification_errors": 0,
+    "evidence_completeness": 0.0,
+    "correct_completeness": 0.0,
+    "executions_gt": 120,
+    "executions_output": 120,
+    "exposure_precision": 0.625,
+    "exposure_recall": 1.0,
+    "false_pq_claims": 0,
+    "pq_claims": 0,
+    "pq_claim_recall": 0.0,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "ready_claim_recall": 0.0,
+    "unverified_share": 0.0,
+    "label_confusion": {
+     "pq->exposed": 45,
+     "exposed->exposed": 75
+    }
+   }
+  },
+  "agentcbom_detail": {
+   "unknown_reasons": {
+    "undeclared intermediary": 21
+   },
+   "notes": {
+    "undeclared-intermediary": 21
+   },
+   "observed_coverage_mean": 0.9833,
+   "not_transmitted_segments": 0,
+   "labels": {
+    "exposed": 75,
+    "pq-boundary-complete": 34,
+    "pq-observed": 10,
+    "unverified": 1
+   },
+   "outside_boundary": {
+    "www.ietf.org": 3,
+    "www.gnu.org": 5,
+    "example.com": 4,
+    "www.wikipedia.org": 6,
+    "github.com": 8,
+    "www.python.org": 6,
+    "www.debian.org": 8
+   }
+  },
+  "sensor_stats": {
+   "ev": "stats",
+   "t": 1797014023.876413,
+   "uptime_s": 142.56268858909607,
+   "packets": 10497,
+   "tcp_in_scope": 7498,
+   "hs": 411,
+   "cleartext": 23,
+   "incomplete": 0,
+   "kernel_packets": 20994,
+   "kernel_drops": 0
+  },
+  "instances": {
+   "gt_instances": 444,
+   "gt_4tuples": 444,
+   "gt_requests": 777
+  }
+ },
+ "cbom": {
+  "emitted": 120,
+  "validated": 120,
+  "schema_invalid": 0,
+  "errors": [],
+  "bytes_mean": 14756.691666666668
+ },
+ "consumer": {
+  "executions": 120,
+  "labels": {
+   "exposed": 75,
+   "pq-boundary-complete": 34,
+   "pq-observed": 10,
+   "unverified": 1
+  },
+  "Q1_executions_with_quantum_vulnerable_dependencies": {
+   "count": 75,
+   "share": 0.625,
+   "examples": {
+    "R01-0000": [
+     "weather.lab"
+    ],
+    "R01-0003": [
+     "inference-fallback.lab",
+     "translate.internal",
+     "weather.lab"
+    ],
+    "R01-0004": [
+     "github.com",
+     "inference-fallback.lab"
+    ]
+   }
+  },
+  "Q2_dependencies_absent_from_build_inventory": {
+   "endpoints": {
+    "kb.internal": 38,
+    "translate.internal": 27,
+    "inference-fallback.lab": 23,
+    "github.com": 8,
+    "archive-mcp.lab": 8,
+    "www.debian.org": 8,
+    "www.python.org": 6,
+    "www.wikipedia.org": 6,
+    "www.gnu.org": 5,
+    "example.com": 4,
+    "www.ietf.org": 3
+   },
+   "executions_affected": 90
+  },
+  "Q3_executions_with_incomplete_evidence": {
+   "count": 53,
+   "by_aggregate": {
+    "unknown": 47,
+    "incomplete": 6
+   },
+   "examples": {
+    "R01-0004": {
+     "aggregate": "unknown",
+     "why": "Not established: paths end outside the boundary at github.com. The absence of a Via header is not evidence that no intermediary exists.",
+     "unknown": [
+      "agent",
+      "svc:github.com"
+     ]
+    },
+    "R01-0007": {
+     "aggregate": "unknown",
+     "why": "Not established: paths end outside the boundary at www.debian.org, www.ietf.org. The absence of a Via header is not evidence that no intermediary exists.",
+     "unknown": [
+      "agent",
+      "svc:www.debian.org",
+      "svc:www.ietf.org"
+     ]
+    }
+   }
+  },
+  "Q4_endpoints_introducing_classical_key_establishment": {
+   "translate.internal": {
+    "classical-qv": 27
+   },
+   "inference-fallback.lab": {
+    "classical-qv": 23
+   },
+   "legacy.lab": {
+    "unencrypted": 21
+   },
+   "ledger-mcp.lab": {
+    "classical-qv": 16
+   },
+   "weather.lab": {
+    "classical-qv": 12
+   },
+   "github.com": {
+    "classical-qv": 8
+   },
+   "www.gnu.org": {
+    "classical-qv": 5
+   }
+  },
+  "Q5_traceability_to_baseline": {
+   "executions_linked_by_bom_link": 120,
+   "baseline_linked_to_sbom": true,
+   "dependencies_traced": 1010,
+   "dependencies_untraced": 163,
+   "traced_share": 0.861,
+   "untraced": {
+    "svc:kb.internal": 38,
+    "svc:translate.internal": 27,
+    "svc:inference-fallback.lab": 23,
+    "alg:sha256WithRSAEncryption": 18,
+    "alg:ecdsa-with-SHA384": 9,
+    "svc:github.com": 8,
+    "svc:archive-mcp.lab": 8,
+    "svc:www.debian.org": 8,
+    "svc:www.python.org": 6,
+    "svc:www.wikipedia.org": 6,
+    "svc:www.gnu.org": 5,
+    "svc:example.com": 4,
+    "svc:www.ietf.org": 3
+   }
+  },
+  "readiness_gate": {
+   "policy": "every execution pq-boundary-complete",
+   "passes": false,
+   "blocking_executions": 86
+  }
+ },
+ "code_sha256_digest": "362c2883ad5f63ca4e639ff4747a1abbff5d84194cebfa5fd811b3df39c941fb"
+}

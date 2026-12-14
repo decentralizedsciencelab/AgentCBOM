@@ -1,0 +1,411 @@
+{
+ "runs": [
+  "exp1-pooled-c16-s1",
+  "exp1-pooled-c16-s2",
+  "exp1-pooled-c16-s3",
+  "exp1-pooled-c16-s4",
+  "exp1-pooled-c16-s5"
+ ],
+ "results": {
+  "client-spans@0.05": {
+   "AgentCBOM": {
+    "false_pq_claims": 0,
+    "pq_claims": 93.2,
+    "false_ready_claims": 0,
+    "ready_claims": 93.2,
+    "exposure_recall": 0.97236,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.12668000000000001,
+    "evidence_completeness": 0.9575400000000001,
+    "correct_completeness": 0.9575400000000001,
+    "executions_output": 300
+   },
+   "A5-ungated": {
+    "false_pq_claims": 0,
+    "pq_claims": 96,
+    "false_ready_claims": 0,
+    "ready_claims": 96,
+    "exposure_recall": 0.97236,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.11734,
+    "evidence_completeness": 0.9575400000000001,
+    "correct_completeness": 0.9575400000000001,
+    "executions_output": 300
+   },
+   "A6-no-missing-span-check": {
+    "false_pq_claims": 1,
+    "pq_claims": 115,
+    "false_ready_claims": 1,
+    "ready_claims": 115,
+    "exposure_recall": 0.97236,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.05402,
+    "evidence_completeness": 0.9575400000000001,
+    "correct_completeness": 0.9575400000000001,
+    "executions_output": 300
+   },
+   "B3+": {
+    "false_pq_claims": 4.6,
+    "pq_claims": 104.4,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "exposure_recall": 0.9735199999999999,
+    "exposure_precision": 0.86696,
+    "unverified_share": 0.00198,
+    "evidence_completeness": 0.36972,
+    "correct_completeness": 0.36972,
+    "executions_output": 300
+   }
+  },
+  "client-spans@0.2": {
+   "AgentCBOM": {
+    "false_pq_claims": 0,
+    "pq_claims": 40,
+    "false_ready_claims": 0,
+    "ready_claims": 40,
+    "exposure_recall": 0.91314,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.33799999999999997,
+    "evidence_completeness": 0.83194,
+    "correct_completeness": 0.83194,
+    "executions_output": 300
+   },
+   "A5-ungated": {
+    "false_pq_claims": 0,
+    "pq_claims": 43.6,
+    "false_ready_claims": 0,
+    "ready_claims": 43.6,
+    "exposure_recall": 0.91314,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.326,
+    "evidence_completeness": 0.83194,
+    "correct_completeness": 0.83194,
+    "executions_output": 300
+   },
+   "A6-no-missing-span-check": {
+    "false_pq_claims": 4.4,
+    "pq_claims": 84.8,
+    "false_ready_claims": 4.4,
+    "ready_claims": 84.8,
+    "exposure_recall": 0.91314,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.18866,
+    "evidence_completeness": 0.83194,
+    "correct_completeness": 0.83194,
+    "executions_output": 300
+   },
+   "B3+": {
+    "false_pq_claims": 13.6,
+    "pq_claims": 113.8,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "exposure_recall": 0.92128,
+    "exposure_precision": 0.88564,
+    "unverified_share": 0.01802,
+    "evidence_completeness": 0.33934,
+    "correct_completeness": 0.33934,
+    "executions_output": 300
+   }
+  },
+  "handshakes@0.05": {
+   "AgentCBOM": {
+    "false_pq_claims": 0,
+    "pq_claims": 97.2,
+    "false_ready_claims": 0,
+    "ready_claims": 97.2,
+    "exposure_recall": 0.97234,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.11332,
+    "evidence_completeness": 0.94998,
+    "correct_completeness": 0.94998,
+    "executions_output": 300
+   },
+   "A5-ungated": {
+    "false_pq_claims": 0,
+    "pq_claims": 97.2,
+    "false_ready_claims": 0,
+    "ready_claims": 97.2,
+    "exposure_recall": 0.97234,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.11332,
+    "evidence_completeness": 0.94998,
+    "correct_completeness": 0.94998,
+    "executions_output": 300
+   },
+   "A6-no-missing-span-check": {
+    "false_pq_claims": 0,
+    "pq_claims": 97.2,
+    "false_ready_claims": 0,
+    "ready_claims": 97.2,
+    "exposure_recall": 0.97234,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.11332,
+    "evidence_completeness": 0.94998,
+    "correct_completeness": 0.94998,
+    "executions_output": 300
+   },
+   "B3+": {
+    "false_pq_claims": 0,
+    "pq_claims": 95.2,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "exposure_recall": 0.99196,
+    "exposure_precision": 0.86242,
+    "unverified_share": 0.01666,
+    "evidence_completeness": 0.37448,
+    "correct_completeness": 0.37448,
+    "executions_output": 300
+   }
+  },
+  "handshakes@0.2": {
+   "AgentCBOM": {
+    "false_pq_claims": 0,
+    "pq_claims": 42.4,
+    "false_ready_claims": 0,
+    "ready_claims": 42.4,
+    "exposure_recall": 0.90196,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.33668,
+    "evidence_completeness": 0.81592,
+    "correct_completeness": 0.81592,
+    "executions_output": 300
+   },
+   "A5-ungated": {
+    "false_pq_claims": 0,
+    "pq_claims": 42.4,
+    "false_ready_claims": 0,
+    "ready_claims": 42.4,
+    "exposure_recall": 0.90196,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.33668,
+    "evidence_completeness": 0.81592,
+    "correct_completeness": 0.81592,
+    "executions_output": 300
+   },
+   "A6-no-missing-span-check": {
+    "false_pq_claims": 0,
+    "pq_claims": 42.4,
+    "false_ready_claims": 0,
+    "ready_claims": 42.4,
+    "exposure_recall": 0.90196,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.33668,
+    "evidence_completeness": 0.81592,
+    "correct_completeness": 0.81592,
+    "executions_output": 300
+   },
+   "B3+": {
+    "false_pq_claims": 0,
+    "pq_claims": 84.4,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "exposure_recall": 0.96206,
+    "exposure_precision": 0.85884,
+    "unverified_share": 0.07002,
+    "evidence_completeness": 0.35525999999999996,
+    "correct_completeness": 0.35525999999999996,
+    "executions_output": 300
+   }
+  },
+  "intermediary-evidence@0.05": {
+   "AgentCBOM": {
+    "false_pq_claims": 0,
+    "pq_claims": 122.8,
+    "false_ready_claims": 0,
+    "ready_claims": 122.8,
+    "exposure_recall": 0.98488,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.02068,
+    "evidence_completeness": 0.995,
+    "correct_completeness": 0.995,
+    "executions_output": 300
+   },
+   "A5-ungated": {
+    "false_pq_claims": 0,
+    "pq_claims": 122.8,
+    "false_ready_claims": 0,
+    "ready_claims": 122.8,
+    "exposure_recall": 0.98488,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.02068,
+    "evidence_completeness": 0.995,
+    "correct_completeness": 0.995,
+    "executions_output": 300
+   },
+   "A6-no-missing-span-check": {
+    "false_pq_claims": 0,
+    "pq_claims": 122.8,
+    "false_ready_claims": 0,
+    "ready_claims": 122.8,
+    "exposure_recall": 0.98488,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.02068,
+    "evidence_completeness": 0.995,
+    "correct_completeness": 0.995,
+    "executions_output": 300
+   },
+   "B3+": {
+    "false_pq_claims": 0.4,
+    "pq_claims": 99.6,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "exposure_recall": 0.99414,
+    "exposure_precision": 0.86668,
+    "unverified_share": 0.004,
+    "evidence_completeness": 0.37934,
+    "correct_completeness": 0.37934,
+    "executions_output": 300
+   }
+  },
+  "intermediary-evidence@0.2": {
+   "AgentCBOM": {
+    "false_pq_claims": 0,
+    "pq_claims": 116.8,
+    "false_ready_claims": 0,
+    "ready_claims": 116.8,
+    "exposure_recall": 0.9504400000000001,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.06066,
+    "evidence_completeness": 0.98692,
+    "correct_completeness": 0.98692,
+    "executions_output": 300
+   },
+   "A5-ungated": {
+    "false_pq_claims": 0,
+    "pq_claims": 116.8,
+    "false_ready_claims": 0,
+    "ready_claims": 116.8,
+    "exposure_recall": 0.9504400000000001,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.06066,
+    "evidence_completeness": 0.98692,
+    "correct_completeness": 0.98692,
+    "executions_output": 300
+   },
+   "A6-no-missing-span-check": {
+    "false_pq_claims": 0,
+    "pq_claims": 116.8,
+    "false_ready_claims": 0,
+    "ready_claims": 116.8,
+    "exposure_recall": 0.9504400000000001,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.06066,
+    "evidence_completeness": 0.98692,
+    "correct_completeness": 0.98692,
+    "executions_output": 300
+   },
+   "B3+": {
+    "false_pq_claims": 2,
+    "pq_claims": 104,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "exposure_recall": 0.96314,
+    "exposure_precision": 0.88444,
+    "unverified_share": 0.022680000000000002,
+    "evidence_completeness": 0.3741,
+    "correct_completeness": 0.3741,
+    "executions_output": 300
+   }
+  },
+  "root-spans@0.05": {
+   "AgentCBOM": {
+    "false_pq_claims": 0,
+    "pq_claims": 121.4,
+    "false_ready_claims": 0,
+    "ready_claims": 121.4,
+    "exposure_recall": 0.94578,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.048,
+    "evidence_completeness": 0.95256,
+    "correct_completeness": 0.95256,
+    "executions_output": 285.6
+   },
+   "A5-ungated": {
+    "false_pq_claims": 0,
+    "pq_claims": 121.4,
+    "false_ready_claims": 0,
+    "ready_claims": 121.4,
+    "exposure_recall": 0.94578,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.048,
+    "evidence_completeness": 0.95256,
+    "correct_completeness": 0.95256,
+    "executions_output": 285.6
+   },
+   "A6-no-missing-span-check": {
+    "false_pq_claims": 0,
+    "pq_claims": 121.4,
+    "false_ready_claims": 0,
+    "ready_claims": 121.4,
+    "exposure_recall": 0.94578,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.048,
+    "evidence_completeness": 0.95256,
+    "correct_completeness": 0.95256,
+    "executions_output": 285.6
+   },
+   "B3+": {
+    "false_pq_claims": 0,
+    "pq_claims": 95.6,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "exposure_recall": 0.94578,
+    "exposure_precision": 0.86464,
+    "unverified_share": 0.048,
+    "evidence_completeness": 0.3636,
+    "correct_completeness": 0.3636,
+    "executions_output": 285.6
+   }
+  },
+  "root-spans@0.2": {
+   "AgentCBOM": {
+    "false_pq_claims": 0,
+    "pq_claims": 100,
+    "false_ready_claims": 0,
+    "ready_claims": 100,
+    "exposure_recall": 0.78438,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.21266,
+    "evidence_completeness": 0.78608,
+    "correct_completeness": 0.78608,
+    "executions_output": 236.2
+   },
+   "A5-ungated": {
+    "false_pq_claims": 0,
+    "pq_claims": 100,
+    "false_ready_claims": 0,
+    "ready_claims": 100,
+    "exposure_recall": 0.78438,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.21266,
+    "evidence_completeness": 0.78608,
+    "correct_completeness": 0.78608,
+    "executions_output": 236.2
+   },
+   "A6-no-missing-span-check": {
+    "false_pq_claims": 0,
+    "pq_claims": 100,
+    "false_ready_claims": 0,
+    "ready_claims": 100,
+    "exposure_recall": 0.78438,
+    "exposure_precision": 1.0,
+    "unverified_share": 0.21266,
+    "evidence_completeness": 0.78608,
+    "correct_completeness": 0.78608,
+    "executions_output": 236.2
+   },
+   "B3+": {
+    "false_pq_claims": 0,
+    "pq_claims": 77.4,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "exposure_recall": 0.78438,
+    "exposure_precision": 0.85814,
+    "unverified_share": 0.21266,
+    "evidence_completeness": 0.30072,
+    "correct_completeness": 0.30072,
+    "executions_output": 236.2
+   }
+  }
+ }
+}

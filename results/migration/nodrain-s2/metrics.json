@@ -1,0 +1,275 @@
+{
+ "schedule": {
+  "variant": "nodrain",
+  "seed": 2,
+  "t_up_s": 15.0,
+  "t_drain_s": null,
+  "t_end_s": 45.0,
+  "tasks": "travel,translate,research,kb",
+  "concurrency": 4,
+  "pace_ms": 200,
+  "max_conn": 8,
+  "agent": "CPython 3.15.2",
+  "upgraded": [
+   "weather.lab",
+   "translate.internal"
+  ],
+  "events": [
+   {
+    "what": "upgrade",
+    "t": 1796169158.1933012
+   }
+  ],
+  "t0": 1796169143.1897392,
+  "agent_summary": {
+   "executions": 857,
+   "wall_s": 45.167
+  }
+ },
+ "eval": {
+  "workload": {
+   "executions": 857,
+   "label_counts": {
+    "pq": 559,
+    "exposed": 298
+   },
+   "exposed_share": 0.3477,
+   "segment_categories": {
+    "pq-pure": 95,
+    "pq-hybrid": 3648,
+    "quantum-vulnerable": 298
+   },
+   "distinct_profiles": 6
+  },
+  "methods": {
+   "AgentCBOM": {
+    "attribution_all": {
+     "pred": 2883,
+     "gt": 2883,
+     "tp": 2883,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "attribution_first_hop": {
+     "pred": 2449,
+     "gt": 2449,
+     "tp": 2449,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "attribution_downstream": {
+     "pred": 434,
+     "gt": 434,
+     "tp": 434,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "request_first_hop": {
+     "gt": 3607,
+     "pred": 3607,
+     "recall": 1.0,
+     "precision": 1.0,
+     "recall_correct_class": 1.0
+    },
+    "request_downstream": {
+     "gt": 434,
+     "pred": 434,
+     "recall": 1.0,
+     "precision": 1.0,
+     "recall_correct_class": 1.0
+    },
+    "unmatched_instances": 0,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 1.0,
+    "correct_completeness": 1.0,
+    "executions_gt": 857,
+    "executions_output": 857,
+    "exposure_precision": 1.0,
+    "exposure_recall": 1.0,
+    "false_pq_claims": 0,
+    "pq_claims": 559,
+    "pq_claim_recall": 1.0,
+    "false_ready_claims": 0,
+    "ready_claims": 559,
+    "ready_claim_recall": 1.0,
+    "unverified_share": 0.0,
+    "label_confusion": {
+     "pq->pq-boundary-complete": 559,
+     "exposed->exposed": 298
+    },
+    "boundary_complete_claims": 857,
+    "boundary_complete_precision": 1.0,
+    "low_confidence_segments": 0,
+    "low_confidence_carriage_correct": 0,
+    "exposed_low_basis": 0,
+    "orphan_traces": 0
+   },
+   "B4b-otel-tls": {
+    "attribution_all": {
+     "pred": 2883,
+     "gt": 2883,
+     "tp": 2883,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "attribution_first_hop": {
+     "pred": 2449,
+     "gt": 2449,
+     "tp": 2449,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "attribution_downstream": {
+     "pred": 434,
+     "gt": 434,
+     "tp": 434,
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0
+    },
+    "request_first_hop": {
+     "gt": 3607,
+     "pred": 3607,
+     "recall": 1.0,
+     "precision": 1.0,
+     "recall_correct_class": 1.0
+    },
+    "request_downstream": {
+     "gt": 434,
+     "pred": 434,
+     "recall": 1.0,
+     "precision": 1.0,
+     "recall_correct_class": 1.0
+    },
+    "unmatched_instances": 0,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 1.0,
+    "correct_completeness": 1.0,
+    "executions_gt": 857,
+    "executions_output": 857,
+    "exposure_precision": 1.0,
+    "exposure_recall": 1.0,
+    "false_pq_claims": 0,
+    "pq_claims": 559,
+    "pq_claim_recall": 1.0,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "ready_claim_recall": 0.0,
+    "unverified_share": 0.0,
+    "label_confusion": {
+     "pq->pq-observed": 559,
+     "exposed->exposed": 298
+    },
+    "boundary_complete_claims": 0,
+    "boundary_complete_precision": null,
+    "low_confidence_segments": 0,
+    "low_confidence_carriage_correct": 0,
+    "exposed_low_basis": 0,
+    "orphan_traces": 0
+   },
+   "B3": {
+    "attribution_all": {
+     "pred": 2276,
+     "gt": 2883,
+     "tp": 1574,
+     "precision": 0.6916,
+     "recall": 0.546,
+     "f1": 0.6102
+    },
+    "attribution_first_hop": {
+     "pred": 2276,
+     "gt": 2449,
+     "tp": 1574,
+     "precision": 0.6916,
+     "recall": 0.6427,
+     "f1": 0.6662
+    },
+    "attribution_downstream": {
+     "pred": 0,
+     "gt": 434,
+     "tp": 0,
+     "precision": null,
+     "recall": 0.0,
+     "f1": 0.0
+    },
+    "request_first_hop": {
+     "gt": 3607,
+     "pred": 3607,
+     "recall": 0.5012,
+     "precision": 0.5589,
+     "recall_correct_class": 0.5012
+    },
+    "request_downstream": {
+     "gt": 434,
+     "pred": 0,
+     "recall": 0.0,
+     "precision": null,
+     "recall_correct_class": 0.0
+    },
+    "unmatched_instances": 0,
+    "classification_accuracy": 1.0,
+    "classification_errors": 0,
+    "evidence_completeness": 0.546,
+    "correct_completeness": 0.546,
+    "executions_gt": 857,
+    "executions_output": 857,
+    "exposure_precision": 1.0,
+    "exposure_recall": 0.2718,
+    "false_pq_claims": 0,
+    "pq_claims": 342,
+    "pq_claim_recall": 0.6118,
+    "false_ready_claims": 0,
+    "ready_claims": 0,
+    "ready_claim_recall": 0.0,
+    "unverified_share": 0.5064,
+    "label_confusion": {
+     "pq->pq-observed": 342,
+     "exposed->unverified": 217,
+     "pq->unverified": 217,
+     "exposed->exposed": 81
+    },
+    "boundary_complete_claims": 0,
+    "boundary_complete_precision": null,
+    "low_confidence_segments": 3607,
+    "low_confidence_carriage_correct": 2016,
+    "exposed_low_basis": 0,
+    "orphan_traces": 0
+   }
+  },
+  "agentcbom_detail": {
+   "unknown_reasons": {},
+   "notes": {},
+   "observed_coverage_mean": 1.0,
+   "not_transmitted_segments": 0,
+   "labels": {
+    "exposed": 298,
+    "pq-boundary-complete": 559
+   },
+   "outside_boundary": {}
+  },
+  "sensor_stats": {
+   "ev": "stats",
+   "t": 1796169190.9080212,
+   "uptime_s": 49.30060577392578,
+   "packets": 24035,
+   "tcp_in_scope": 19375,
+   "hs": 202,
+   "cleartext": 0,
+   "incomplete": 0,
+   "kernel_packets": 48070,
+   "kernel_drops": 0
+  },
+  "instances": {
+   "gt_instances": 204,
+   "gt_4tuples": 204,
+   "gt_requests": 4041
+  }
+ }
+}

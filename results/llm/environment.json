@@ -1,0 +1,23 @@
+{
+ "model_file": "Qwen3-0.6B-Q4_K_M.gguf",
+ "model_sha256": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+ "server_build": "b1-b7a59f3",
+ "server_props": {
+  "total_slots": 2,
+  "model_path": "/home/claude/models/Qwen3-0.6B-Q4_K_M.gguf",
+  "chat_template_caps": {
+   "supports_object_arguments": true,
+   "supports_parallel_tool_calls": true,
+   "supports_preserve_reasoning": false,
+   "supports_reasoning_effort": false,
+   "supports_string_content": true,
+   "supports_system_role": true,
+   "supports_tool_calls": true,
+   "supports_tools": true,
+   "supports_typed_content": false,
+   "reasoning_effort_levels": [],
+   "reasoning_effort_rejected": []
+  }
+ },
+ "started": "2026-12-01T20:24:12"
+}

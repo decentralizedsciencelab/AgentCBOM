@@ -1,0 +1,4 @@
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796156639.6120899, "backend_peer_port": 51700, "gt_exec": "e003-00154", "gt_call": "e003-00154:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796156639.6420848, "backend_peer_port": 51700, "gt_exec": "e003-00154", "gt_call": "e003-00154:1.0", "mcp_method": "tools/list", "mcp_name": null}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796156639.8724816, "backend_peer_port": 51706, "gt_exec": "e003-00161", "gt_call": "e003-00161:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}
+{"ev": "req", "host": "ledger-mcp.lab", "t": 1796156640.190483, "backend_peer_port": 51708, "gt_exec": "e003-00168", "gt_call": "e003-00168:1.0", "mcp_method": "tools/call", "mcp_name": "balance"}

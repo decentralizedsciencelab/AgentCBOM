@@ -1,0 +1,29 @@
+{
+  "_source": "IANA TLS Supported Groups registry entries relevant to TLS 1.3 key establishment, transcribed by hand for the evaluation oracle (independent of agentcbom/correlate.py). References: RFC 8446 (ECDHE/FFDHE groups), RFC 7919 (ffdhe*), RFC 10024 / draft-ietf-tls-ecdhe-mlkem (4587-4589; obsoletes 25497/25498), draft-ietf-tls-mlkem (512-514).",
+  "_categories": {
+    "pq-hybrid": "registered post-quantum/traditional hybrid; resists HNDL if either component holds",
+    "pq-pure": "registered pure ML-KEM (FIPS 203)",
+    "pq-obsolete": "pre-standard Kyber draft code point; not counted as standardized PQ",
+    "quantum-vulnerable": "ECDHE or FFDHE only"
+  },
+  "groups": [
+    {"value": 23,    "name": "secp256r1",            "aliases": ["prime256v1", "P-256"], "category": "quantum-vulnerable"},
+    {"value": 24,    "name": "secp384r1",            "aliases": ["P-384"],               "category": "quantum-vulnerable"},
+    {"value": 25,    "name": "secp521r1",            "aliases": ["P-521"],               "category": "quantum-vulnerable"},
+    {"value": 29,    "name": "x25519",               "aliases": ["X25519"],              "category": "quantum-vulnerable"},
+    {"value": 30,    "name": "x448",                 "aliases": ["X448"],                "category": "quantum-vulnerable"},
+    {"value": 256,   "name": "ffdhe2048",            "aliases": [],                      "category": "quantum-vulnerable"},
+    {"value": 257,   "name": "ffdhe3072",            "aliases": [],                      "category": "quantum-vulnerable"},
+    {"value": 258,   "name": "ffdhe4096",            "aliases": [],                      "category": "quantum-vulnerable"},
+    {"value": 259,   "name": "ffdhe6144",            "aliases": [],                      "category": "quantum-vulnerable"},
+    {"value": 260,   "name": "ffdhe8192",            "aliases": [],                      "category": "quantum-vulnerable"},
+    {"value": 512,   "name": "MLKEM512",             "aliases": ["ML-KEM-512"],          "category": "pq-pure"},
+    {"value": 513,   "name": "MLKEM768",             "aliases": ["ML-KEM-768"],          "category": "pq-pure"},
+    {"value": 514,   "name": "MLKEM1024",            "aliases": ["ML-KEM-1024"],         "category": "pq-pure"},
+    {"value": 4587,  "name": "SecP256r1MLKEM768",    "aliases": [],                      "category": "pq-hybrid"},
+    {"value": 4588,  "name": "X25519MLKEM768",       "aliases": [],                      "category": "pq-hybrid"},
+    {"value": 4589,  "name": "SecP384r1MLKEM1024",   "aliases": [],                      "category": "pq-hybrid"},
+    {"value": 25497, "name": "X25519Kyber768Draft00",    "aliases": [],                  "category": "pq-obsolete"},
+    {"value": 25498, "name": "SecP256r1Kyber768Draft00", "aliases": [],                  "category": "pq-obsolete"}
+  ]
+}

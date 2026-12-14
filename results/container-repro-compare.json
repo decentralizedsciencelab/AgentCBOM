@@ -1,0 +1,167 @@
+{
+ "summary": {
+  "runs_compared": 18,
+  "oracle_labels_identical": 18,
+  "agentcbom_labels_identical": 17,
+  "agentcbom_runs": 17
+ },
+ "runs": [
+  {
+   "run": "exp1-agent315-pooled-c4-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 0.997,
+   "first_hop_f1_reported": 0.9992,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "exp1-fresh-c1-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 1.0,
+   "first_hop_f1_reported": 1.0,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "exp1-fresh-c16-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 0.9993,
+   "first_hop_f1_reported": 0.9986,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "exp1-fresh-c4-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 0.9993,
+   "first_hop_f1_reported": 0.9986,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "exp1-opaqueproxy-pooled-c4-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 0.997,
+   "first_hop_f1_reported": 0.9992,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "exp1-pooled-c1-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 1.0,
+   "first_hop_f1_reported": 1.0,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "exp1-pooled-c16-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 1.0,
+   "first_hop_f1_reported": 1.0,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "exp1-pooled-c4-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 1.0,
+   "first_hop_f1_reported": 0.9992,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "exp1-stocktracing-pooled-c4-s1",
+   "oracle_labels_identical": true
+  },
+  {
+   "run": "stress-failures-retries-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 0.9986,
+   "first_hop_f1_reported": 0.9993,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "stress-intermediaries-stealth-agent315-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 1.0,
+   "first_hop_f1_reported": 1.0,
+   "false_pq_container": 36,
+   "false_pq_reported": 36
+  },
+  {
+   "run": "stress-intermediaries-stealth-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 1.0,
+   "first_hop_f1_reported": 1.0,
+   "false_pq_container": 36,
+   "false_pq_reported": 36
+  },
+  {
+   "run": "stress-intermediaries-via-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 1.0,
+   "first_hop_f1_reported": 1.0,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "stress-legacy-persistent-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 1.0,
+   "first_hop_f1_reported": 1.0,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "stress-portreuse-fresh-c16-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 1.0,
+   "first_hop_f1_reported": 1.0,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "stress-preexisting-conns-agent314-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 0.9976,
+   "first_hop_f1_reported": 0.9985,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "stress-preexisting-conns-agent315-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 0.9992,
+   "first_hop_f1_reported": 0.9984,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  },
+  {
+   "run": "stress-rolling-upgrade-s1",
+   "oracle_labels_identical": true,
+   "agentcbom_labels_identical": true,
+   "first_hop_f1_container": 0.9993,
+   "first_hop_f1_reported": 0.9986,
+   "false_pq_container": 0,
+   "false_pq_reported": 0
+  }
+ ]
+}

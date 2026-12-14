@@ -1,0 +1,1744 @@
+{
+ "trials": [
+  {
+   "variant": "drain",
+   "seed": 1,
+   "executions": 862,
+   "affected": 434,
+   "phases": {
+    "P1": {
+     "affected": 145,
+     "truth_exposed": 145,
+     "false_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 145,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 145
+     }
+    },
+    "P3": {
+     "affected": 144,
+     "truth_exposed": 74,
+     "false_ready": {
+      "configuration": 74,
+      "endpoint-scan": 70,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 1,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 74,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 74,
+      "pq-boundary-complete": 70
+     }
+    },
+    "P4": {
+     "affected": 145,
+     "truth_exposed": 1,
+     "false_ready": {
+      "configuration": 1,
+      "endpoint-scan": 1,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 1,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 1,
+      "pq-boundary-complete": 144
+     }
+    }
+   },
+   "after_upgrade": {
+    "affected": 289,
+    "exposed": 75,
+    "exposure_ends_s": 15.03832721710205,
+    "agentcbom_confirms_s": 15.03832721710205,
+    "b4b_confirms_s": 15.03832721710205,
+    "endpoint_scan_ready_s": 0.4968400001525879,
+    "configuration_ready_s": 0.0,
+    "trial_end_s": 29.953486442565918,
+    "drain_s": 14.992115020751953
+   },
+   "hosts": {
+    "translate.internal": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 73,
+     "new_conns_after_upgrade": 1,
+     "new_conns_after_upgrade_hybrid": 1,
+     "residual_exposure_s": 15.03568720817566,
+     "classical_lifetime_s": [
+      30.013
+     ]
+    },
+    "weather.lab": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 1,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 2,
+     "new_conns_after_upgrade": 7,
+     "new_conns_after_upgrade_hybrid": 7,
+     "residual_exposure_s": 0.24860453605651855,
+     "classical_lifetime_s": [
+      3.723,
+      2.05,
+      1.913,
+      2.191,
+      0.565,
+      2.298,
+      1.934
+     ]
+    }
+   },
+   "all": {
+    "executions": 862,
+    "truth_exposed": 220,
+    "exposed_tp": {
+     "configuration": 145,
+     "endpoint-scan": 149,
+     "AgentCBOM": 220,
+     "B4b-tls-tracing": 220
+    },
+    "exposed_pred": {
+     "configuration": 145,
+     "endpoint-scan": 150,
+     "AgentCBOM": 220,
+     "B4b-tls-tracing": 220
+    },
+    "false_ready": {
+     "configuration": 75,
+     "endpoint-scan": 71,
+     "AgentCBOM": 0
+    },
+    "false_pq_b4b": 0
+   }
+  },
+  {
+   "variant": "drain",
+   "seed": 2,
+   "executions": 858,
+   "affected": 432,
+   "phases": {
+    "P1": {
+     "affected": 144,
+     "truth_exposed": 144,
+     "false_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 144,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 144
+     }
+    },
+    "P3": {
+     "affected": 145,
+     "truth_exposed": 79,
+     "false_ready": {
+      "configuration": 79,
+      "endpoint-scan": 74,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 79,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 79,
+      "pq-boundary-complete": 66
+     }
+    },
+    "P4": {
+     "affected": 143,
+     "truth_exposed": 1,
+     "false_ready": {
+      "configuration": 1,
+      "endpoint-scan": 1,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 1,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 1,
+      "pq-boundary-complete": 142
+     }
+    }
+   },
+   "after_upgrade": {
+    "affected": 288,
+    "exposed": 80,
+    "exposure_ends_s": 15.144495487213135,
+    "agentcbom_confirms_s": 15.144495487213135,
+    "b4b_confirms_s": 15.144495487213135,
+    "endpoint_scan_ready_s": 0.48328232765197754,
+    "configuration_ready_s": 0.0,
+    "trial_end_s": 29.925273418426514,
+    "drain_s": 14.997992515563965
+   },
+   "hosts": {
+    "translate.internal": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 74,
+     "new_conns_after_upgrade": 1,
+     "new_conns_after_upgrade_hybrid": 1,
+     "residual_exposure_s": 15.141292572021484,
+     "classical_lifetime_s": [
+      30.113
+     ]
+    },
+    "weather.lab": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 6,
+     "new_conns_after_upgrade": 12,
+     "new_conns_after_upgrade_hybrid": 12,
+     "residual_exposure_s": 1.141869068145752,
+     "classical_lifetime_s": [
+      2.484,
+      1.444,
+      2.885,
+      3.504,
+      1.809,
+      1.387,
+      2.418
+     ]
+    }
+   },
+   "all": {
+    "executions": 858,
+    "truth_exposed": 224,
+    "exposed_tp": {
+     "configuration": 144,
+     "endpoint-scan": 149,
+     "AgentCBOM": 224,
+     "B4b-tls-tracing": 224
+    },
+    "exposed_pred": {
+     "configuration": 144,
+     "endpoint-scan": 149,
+     "AgentCBOM": 224,
+     "B4b-tls-tracing": 224
+    },
+    "false_ready": {
+     "configuration": 80,
+     "endpoint-scan": 75,
+     "AgentCBOM": 0
+    },
+    "false_pq_b4b": 0
+   }
+  },
+  {
+   "variant": "drain",
+   "seed": 3,
+   "executions": 857,
+   "affected": 432,
+   "phases": {
+    "P1": {
+     "affected": 145,
+     "truth_exposed": 145,
+     "false_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 145,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 145
+     }
+    },
+    "P3": {
+     "affected": 143,
+     "truth_exposed": 81,
+     "false_ready": {
+      "configuration": 81,
+      "endpoint-scan": 77,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 81,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 81,
+      "pq-boundary-complete": 62
+     }
+    },
+    "P4": {
+     "affected": 144,
+     "truth_exposed": 1,
+     "false_ready": {
+      "configuration": 1,
+      "endpoint-scan": 1,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 1,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 1,
+      "pq-boundary-complete": 143
+     }
+    }
+   },
+   "after_upgrade": {
+    "affected": 287,
+    "exposed": 82,
+    "exposure_ends_s": 15.177160739898682,
+    "agentcbom_confirms_s": 15.177160739898682,
+    "b4b_confirms_s": 15.177160739898682,
+    "endpoint_scan_ready_s": 0.4689009189605713,
+    "configuration_ready_s": 0.0,
+    "trial_end_s": 29.93555760383606,
+    "drain_s": 14.998749732971191
+   },
+   "hosts": {
+    "translate.internal": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 73,
+     "new_conns_after_upgrade": 1,
+     "new_conns_after_upgrade_hybrid": 1,
+     "residual_exposure_s": 15.174863338470459,
+     "classical_lifetime_s": [
+      30.142
+     ]
+    },
+    "weather.lab": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 9,
+     "new_conns_after_upgrade": 11,
+     "new_conns_after_upgrade_hybrid": 11,
+     "residual_exposure_s": 1.7887303829193115,
+     "classical_lifetime_s": [
+      1.867,
+      2.473,
+      1.641,
+      0.799,
+      1.411,
+      3.259,
+      1.167,
+      3.816
+     ]
+    }
+   },
+   "all": {
+    "executions": 857,
+    "truth_exposed": 227,
+    "exposed_tp": {
+     "configuration": 145,
+     "endpoint-scan": 149,
+     "AgentCBOM": 227,
+     "B4b-tls-tracing": 227
+    },
+    "exposed_pred": {
+     "configuration": 145,
+     "endpoint-scan": 149,
+     "AgentCBOM": 227,
+     "B4b-tls-tracing": 227
+    },
+    "false_ready": {
+     "configuration": 82,
+     "endpoint-scan": 78,
+     "AgentCBOM": 0
+    },
+    "false_pq_b4b": 0
+   }
+  },
+  {
+   "variant": "drain",
+   "seed": 4,
+   "executions": 857,
+   "affected": 432,
+   "phases": {
+    "P1": {
+     "affected": 145,
+     "truth_exposed": 145,
+     "false_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 145,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 145
+     }
+    },
+    "P3": {
+     "affected": 144,
+     "truth_exposed": 82,
+     "false_ready": {
+      "configuration": 82,
+      "endpoint-scan": 77,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 82,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 82,
+      "pq-boundary-complete": 62
+     }
+    },
+    "P4": {
+     "affected": 143,
+     "truth_exposed": 1,
+     "false_ready": {
+      "configuration": 1,
+      "endpoint-scan": 1,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 1,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 1,
+      "pq-boundary-complete": 142
+     }
+    }
+   },
+   "after_upgrade": {
+    "affected": 287,
+    "exposed": 83,
+    "exposure_ends_s": 15.1287841796875,
+    "agentcbom_confirms_s": 15.1287841796875,
+    "b4b_confirms_s": 15.1287841796875,
+    "endpoint_scan_ready_s": 0.4953322410583496,
+    "configuration_ready_s": 0.0,
+    "trial_end_s": 29.931162357330322,
+    "drain_s": 15.006769180297852
+   },
+   "hosts": {
+    "translate.internal": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 73,
+     "new_conns_after_upgrade": 1,
+     "new_conns_after_upgrade_hybrid": 1,
+     "residual_exposure_s": 15.1261305809021,
+     "classical_lifetime_s": [
+      30.094
+     ]
+    },
+    "weather.lab": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 10,
+     "new_conns_after_upgrade": 10,
+     "new_conns_after_upgrade_hybrid": 10,
+     "residual_exposure_s": 1.9543101787567139,
+     "classical_lifetime_s": [
+      0.423,
+      2.272,
+      3.497,
+      1.417,
+      1.428,
+      3.488,
+      1.818,
+      2.398
+     ]
+    }
+   },
+   "all": {
+    "executions": 857,
+    "truth_exposed": 228,
+    "exposed_tp": {
+     "configuration": 145,
+     "endpoint-scan": 150,
+     "AgentCBOM": 228,
+     "B4b-tls-tracing": 228
+    },
+    "exposed_pred": {
+     "configuration": 145,
+     "endpoint-scan": 150,
+     "AgentCBOM": 228,
+     "B4b-tls-tracing": 228
+    },
+    "false_ready": {
+     "configuration": 83,
+     "endpoint-scan": 78,
+     "AgentCBOM": 0
+    },
+    "false_pq_b4b": 0
+   }
+  },
+  {
+   "variant": "drain",
+   "seed": 5,
+   "executions": 861,
+   "affected": 434,
+   "phases": {
+    "P1": {
+     "affected": 145,
+     "truth_exposed": 145,
+     "false_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 145,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 145
+     }
+    },
+    "P3": {
+     "affected": 144,
+     "truth_exposed": 77,
+     "false_ready": {
+      "configuration": 77,
+      "endpoint-scan": 73,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 77,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 77,
+      "pq-boundary-complete": 67
+     }
+    },
+    "P4": {
+     "affected": 145,
+     "truth_exposed": 1,
+     "false_ready": {
+      "configuration": 1,
+      "endpoint-scan": 1,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 1,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 1,
+      "pq-boundary-complete": 144
+     }
+    }
+   },
+   "after_upgrade": {
+    "affected": 289,
+    "exposed": 78,
+    "exposure_ends_s": 15.062236785888672,
+    "agentcbom_confirms_s": 15.062236785888672,
+    "b4b_confirms_s": 15.062236785888672,
+    "endpoint_scan_ready_s": 0.443082332611084,
+    "configuration_ready_s": 0.0,
+    "trial_end_s": 29.97877550125122,
+    "drain_s": 14.99765157699585
+   },
+   "hosts": {
+    "translate.internal": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 73,
+     "new_conns_after_upgrade": 1,
+     "new_conns_after_upgrade_hybrid": 1,
+     "residual_exposure_s": 15.06000018119812,
+     "classical_lifetime_s": [
+      30.04
+     ]
+    },
+    "weather.lab": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 1,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 5,
+     "new_conns_after_upgrade": 11,
+     "new_conns_after_upgrade_hybrid": 11,
+     "residual_exposure_s": 0.9024038314819336,
+     "classical_lifetime_s": [
+      3.104,
+      2.669,
+      5.326,
+      0.941,
+      1.969,
+      1.541
+     ]
+    }
+   },
+   "all": {
+    "executions": 861,
+    "truth_exposed": 223,
+    "exposed_tp": {
+     "configuration": 145,
+     "endpoint-scan": 149,
+     "AgentCBOM": 223,
+     "B4b-tls-tracing": 223
+    },
+    "exposed_pred": {
+     "configuration": 145,
+     "endpoint-scan": 149,
+     "AgentCBOM": 223,
+     "B4b-tls-tracing": 223
+    },
+    "false_ready": {
+     "configuration": 78,
+     "endpoint-scan": 74,
+     "AgentCBOM": 0
+    },
+    "false_pq_b4b": 0
+   }
+  },
+  {
+   "variant": "nodrain",
+   "seed": 1,
+   "executions": 860,
+   "affected": 433,
+   "phases": {
+    "P1": {
+     "affected": 145,
+     "truth_exposed": 145,
+     "false_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 145,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 145
+     }
+    },
+    "P3": {
+     "affected": 288,
+     "truth_exposed": 155,
+     "false_ready": {
+      "configuration": 155,
+      "endpoint-scan": 150,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 155,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 155,
+      "pq-boundary-complete": 133
+     }
+    }
+   },
+   "after_upgrade": {
+    "affected": 288,
+    "exposed": 155,
+    "exposure_ends_s": 29.97395944595337,
+    "agentcbom_confirms_s": 29.97395944595337,
+    "b4b_confirms_s": 29.97395944595337,
+    "endpoint_scan_ready_s": 0.4743471145629883,
+    "configuration_ready_s": 0.0,
+    "trial_end_s": 29.97395944595337,
+    "drain_s": null
+   },
+   "hosts": {
+    "translate.internal": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 145,
+     "new_conns_after_upgrade": 0,
+     "new_conns_after_upgrade_hybrid": 0,
+     "residual_exposure_s": 29.9718656539917,
+     "classical_lifetime_s": [
+      44.954
+     ]
+    },
+    "weather.lab": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 10,
+     "new_conns_after_upgrade": 10,
+     "new_conns_after_upgrade_hybrid": 10,
+     "residual_exposure_s": 1.9274559020996094,
+     "classical_lifetime_s": [
+      1.717,
+      1.983,
+      3.775,
+      2.401,
+      1.569,
+      2.593,
+      2.17
+     ]
+    }
+   },
+   "all": {
+    "executions": 860,
+    "truth_exposed": 300,
+    "exposed_tp": {
+     "configuration": 145,
+     "endpoint-scan": 150,
+     "AgentCBOM": 300,
+     "B4b-tls-tracing": 300
+    },
+    "exposed_pred": {
+     "configuration": 145,
+     "endpoint-scan": 150,
+     "AgentCBOM": 300,
+     "B4b-tls-tracing": 300
+    },
+    "false_ready": {
+     "configuration": 155,
+     "endpoint-scan": 150,
+     "AgentCBOM": 0
+    },
+    "false_pq_b4b": 0
+   }
+  },
+  {
+   "variant": "nodrain",
+   "seed": 2,
+   "executions": 857,
+   "affected": 432,
+   "phases": {
+    "P1": {
+     "affected": 144,
+     "truth_exposed": 144,
+     "false_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 144,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 144
+     }
+    },
+    "P3": {
+     "affected": 288,
+     "truth_exposed": 154,
+     "false_ready": {
+      "configuration": 154,
+      "endpoint-scan": 149,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 154,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 154,
+      "pq-boundary-complete": 134
+     }
+    }
+   },
+   "after_upgrade": {
+    "affected": 288,
+    "exposed": 154,
+    "exposure_ends_s": 29.938649654388428,
+    "agentcbom_confirms_s": 29.938649654388428,
+    "b4b_confirms_s": 29.938649654388428,
+    "endpoint_scan_ready_s": 0.5214231014251709,
+    "configuration_ready_s": 0.0,
+    "trial_end_s": 29.94517421722412,
+    "drain_s": null
+   },
+   "hosts": {
+    "translate.internal": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 145,
+     "new_conns_after_upgrade": 0,
+     "new_conns_after_upgrade_hybrid": 0,
+     "residual_exposure_s": 29.935049772262573,
+     "classical_lifetime_s": [
+      44.909
+     ]
+    },
+    "weather.lab": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 9,
+     "new_conns_after_upgrade": 12,
+     "new_conns_after_upgrade_hybrid": 12,
+     "residual_exposure_s": 1.8251075744628906,
+     "classical_lifetime_s": [
+      0.843,
+      1.852,
+      1.639,
+      1.639,
+      2.048,
+      2.421,
+      0.978,
+      0.575,
+      1.89,
+      2.387
+     ]
+    }
+   },
+   "all": {
+    "executions": 857,
+    "truth_exposed": 298,
+    "exposed_tp": {
+     "configuration": 144,
+     "endpoint-scan": 149,
+     "AgentCBOM": 298,
+     "B4b-tls-tracing": 298
+    },
+    "exposed_pred": {
+     "configuration": 144,
+     "endpoint-scan": 149,
+     "AgentCBOM": 298,
+     "B4b-tls-tracing": 298
+    },
+    "false_ready": {
+     "configuration": 154,
+     "endpoint-scan": 149,
+     "AgentCBOM": 0
+    },
+    "false_pq_b4b": 0
+   }
+  },
+  {
+   "variant": "nodrain",
+   "seed": 3,
+   "executions": 856,
+   "affected": 432,
+   "phases": {
+    "P1": {
+     "affected": 145,
+     "truth_exposed": 145,
+     "false_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 145,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 145
+     }
+    },
+    "P3": {
+     "affected": 287,
+     "truth_exposed": 155,
+     "false_ready": {
+      "configuration": 155,
+      "endpoint-scan": 151,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 155,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 155,
+      "pq-boundary-complete": 132
+     }
+    }
+   },
+   "after_upgrade": {
+    "affected": 287,
+    "exposed": 155,
+    "exposure_ends_s": 29.893542051315308,
+    "agentcbom_confirms_s": 29.893542051315308,
+    "b4b_confirms_s": 29.893542051315308,
+    "endpoint_scan_ready_s": 0.4447016716003418,
+    "configuration_ready_s": 0.0,
+    "trial_end_s": 29.8955557346344,
+    "drain_s": null
+   },
+   "hosts": {
+    "translate.internal": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 144,
+     "new_conns_after_upgrade": 0,
+     "new_conns_after_upgrade_hybrid": 0,
+     "residual_exposure_s": 29.889116525650024,
+     "classical_lifetime_s": [
+      47.635
+     ]
+    },
+    "weather.lab": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 11,
+     "new_conns_after_upgrade": 13,
+     "new_conns_after_upgrade_hybrid": 13,
+     "residual_exposure_s": 2.1961684226989746,
+     "classical_lifetime_s": [
+      1.452,
+      2.283,
+      0.607,
+      2.505,
+      2.5,
+      4.704,
+      3.007
+     ]
+    }
+   },
+   "all": {
+    "executions": 856,
+    "truth_exposed": 300,
+    "exposed_tp": {
+     "configuration": 145,
+     "endpoint-scan": 149,
+     "AgentCBOM": 300,
+     "B4b-tls-tracing": 300
+    },
+    "exposed_pred": {
+     "configuration": 145,
+     "endpoint-scan": 149,
+     "AgentCBOM": 300,
+     "B4b-tls-tracing": 300
+    },
+    "false_ready": {
+     "configuration": 155,
+     "endpoint-scan": 151,
+     "AgentCBOM": 0
+    },
+    "false_pq_b4b": 0
+   }
+  },
+  {
+   "variant": "nodrain",
+   "seed": 4,
+   "executions": 858,
+   "affected": 432,
+   "phases": {
+    "P1": {
+     "affected": 145,
+     "truth_exposed": 145,
+     "false_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 145,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 145
+     }
+    },
+    "P3": {
+     "affected": 287,
+     "truth_exposed": 153,
+     "false_ready": {
+      "configuration": 153,
+      "endpoint-scan": 149,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 153,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 153,
+      "pq-boundary-complete": 134
+     }
+    }
+   },
+   "after_upgrade": {
+    "affected": 287,
+    "exposed": 153,
+    "exposure_ends_s": 29.803195476531982,
+    "agentcbom_confirms_s": 29.803195476531982,
+    "b4b_confirms_s": 29.803195476531982,
+    "endpoint_scan_ready_s": 0.5159900188446045,
+    "configuration_ready_s": 0.0,
+    "trial_end_s": 29.883568286895752,
+    "drain_s": null
+   },
+   "hosts": {
+    "translate.internal": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 145,
+     "new_conns_after_upgrade": 0,
+     "new_conns_after_upgrade_hybrid": 0,
+     "residual_exposure_s": 29.800582885742188,
+     "classical_lifetime_s": [
+      44.762
+     ]
+    },
+    "weather.lab": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 9,
+     "new_conns_after_upgrade": 11,
+     "new_conns_after_upgrade_hybrid": 11,
+     "residual_exposure_s": 1.7943096160888672,
+     "classical_lifetime_s": [
+      2.085,
+      0.827,
+      3.299,
+      1.613,
+      1.999,
+      3.221,
+      3.401
+     ]
+    }
+   },
+   "all": {
+    "executions": 858,
+    "truth_exposed": 298,
+    "exposed_tp": {
+     "configuration": 145,
+     "endpoint-scan": 149,
+     "AgentCBOM": 298,
+     "B4b-tls-tracing": 298
+    },
+    "exposed_pred": {
+     "configuration": 145,
+     "endpoint-scan": 149,
+     "AgentCBOM": 298,
+     "B4b-tls-tracing": 298
+    },
+    "false_ready": {
+     "configuration": 153,
+     "endpoint-scan": 149,
+     "AgentCBOM": 0
+    },
+    "false_pq_b4b": 0
+   }
+  },
+  {
+   "variant": "nodrain",
+   "seed": 5,
+   "executions": 861,
+   "affected": 434,
+   "phases": {
+    "P1": {
+     "affected": 145,
+     "truth_exposed": 145,
+     "false_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 145,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 145
+     }
+    },
+    "P3": {
+     "affected": 289,
+     "truth_exposed": 154,
+     "false_ready": {
+      "configuration": 154,
+      "endpoint-scan": 149,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "missed_ready": {
+      "configuration": 0,
+      "endpoint-scan": 0,
+      "B4b-tls-tracing": 0,
+      "AgentCBOM": 0
+     },
+     "agentcbom_exposed_tp": 154,
+     "agentcbom_exposed_fp": 0,
+     "agentcbom_labels": {
+      "exposed": 154,
+      "pq-boundary-complete": 135
+     }
+    }
+   },
+   "after_upgrade": {
+    "affected": 289,
+    "exposed": 154,
+    "exposure_ends_s": 29.90538001060486,
+    "agentcbom_confirms_s": 29.90538001060486,
+    "b4b_confirms_s": 29.90538001060486,
+    "endpoint_scan_ready_s": 0.5203578472137451,
+    "configuration_ready_s": 0.0,
+    "trial_end_s": 29.927253246307373,
+    "drain_s": null
+   },
+   "hosts": {
+    "translate.internal": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 145,
+     "new_conns_after_upgrade": 0,
+     "new_conns_after_upgrade_hybrid": 0,
+     "residual_exposure_s": 29.903428077697754,
+     "classical_lifetime_s": [
+      44.867
+     ]
+    },
+    "weather.lab": {
+     "classical_open_at_upgrade": 1,
+     "classical_closed_within_1s_of_upgrade": 0,
+     "classical_used_after_upgrade": 1,
+     "requests_on_classical_after_upgrade": 9,
+     "new_conns_after_upgrade": 12,
+     "new_conns_after_upgrade_hybrid": 12,
+     "residual_exposure_s": 1.716550588607788,
+     "classical_lifetime_s": [
+      9.204,
+      2.187,
+      2.477,
+      2.552
+     ]
+    }
+   },
+   "all": {
+    "executions": 861,
+    "truth_exposed": 299,
+    "exposed_tp": {
+     "configuration": 145,
+     "endpoint-scan": 150,
+     "AgentCBOM": 299,
+     "B4b-tls-tracing": 299
+    },
+    "exposed_pred": {
+     "configuration": 145,
+     "endpoint-scan": 150,
+     "AgentCBOM": 299,
+     "B4b-tls-tracing": 299
+    },
+    "false_ready": {
+     "configuration": 154,
+     "endpoint-scan": 149,
+     "AgentCBOM": 0
+    },
+    "false_pq_b4b": 0
+   }
+  }
+ ],
+ "summary": {
+  "drain": {
+   "trials": 5,
+   "executions": 4295,
+   "affected": 2164,
+   "P1": {
+    "affected": 724,
+    "truth_exposed": 724,
+    "false_ready": {
+     "configuration": 0,
+     "endpoint-scan": 0,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    },
+    "missed_ready": {
+     "configuration": 0,
+     "endpoint-scan": 0,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    },
+    "agentcbom_exposed_tp": 724,
+    "agentcbom_exposed_fp": 0
+   },
+   "P3": {
+    "affected": 720,
+    "truth_exposed": 393,
+    "false_ready": {
+     "configuration": 393,
+     "endpoint-scan": 371,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    },
+    "missed_ready": {
+     "configuration": 0,
+     "endpoint-scan": 1,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    },
+    "agentcbom_exposed_tp": 393,
+    "agentcbom_exposed_fp": 0
+   },
+   "P4": {
+    "affected": 720,
+    "truth_exposed": 5,
+    "false_ready": {
+     "configuration": 5,
+     "endpoint-scan": 5,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    },
+    "missed_ready": {
+     "configuration": 0,
+     "endpoint-scan": 0,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    },
+    "agentcbom_exposed_tp": 5,
+    "agentcbom_exposed_fp": 0
+   },
+   "after_upgrade": {
+    "affected": {
+     "mean": 288,
+     "min": 287,
+     "max": 289,
+     "n": 5
+    },
+    "exposed": {
+     "mean": 79.6,
+     "min": 75,
+     "max": 83,
+     "n": 5
+    },
+    "exposure_ends_s": {
+     "mean": 15.110200881958008,
+     "min": 15.03832721710205,
+     "max": 15.177160739898682,
+     "n": 5
+    },
+    "agentcbom_confirms_s": {
+     "mean": 15.110200881958008,
+     "min": 15.03832721710205,
+     "max": 15.177160739898682,
+     "n": 5
+    },
+    "b4b_confirms_s": {
+     "mean": 15.110200881958008,
+     "min": 15.03832721710205,
+     "max": 15.177160739898682,
+     "n": 5
+    },
+    "endpoint_scan_ready_s": {
+     "mean": 0.47748756408691406,
+     "min": 0.443082332611084,
+     "max": 0.4968400001525879,
+     "n": 5
+    },
+    "configuration_ready_s": {
+     "mean": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 5
+    },
+    "trial_end_s": {
+     "mean": 29.944851064682005,
+     "min": 29.925273418426514,
+     "max": 29.97877550125122,
+     "n": 5
+    },
+    "drain_s": {
+     "mean": 14.998655605316163,
+     "min": 14.992115020751953,
+     "max": 15.006769180297852,
+     "n": 5
+    },
+    "verification_error_s": {
+     "mean": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 5
+    }
+   },
+   "hosts": {
+    "translate.internal": {
+     "classical_open_at_upgrade": {
+      "mean": 1,
+      "min": 1,
+      "max": 1,
+      "n": 5
+     },
+     "classical_closed_within_1s_of_upgrade": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "n": 5
+     },
+     "classical_used_after_upgrade": {
+      "mean": 1,
+      "min": 1,
+      "max": 1,
+      "n": 5
+     },
+     "requests_on_classical_after_upgrade": {
+      "mean": 73.2,
+      "min": 73,
+      "max": 74,
+      "n": 5
+     },
+     "new_conns_after_upgrade": {
+      "mean": 1,
+      "min": 1,
+      "max": 1,
+      "n": 5
+     },
+     "new_conns_after_upgrade_hybrid": {
+      "mean": 1,
+      "min": 1,
+      "max": 1,
+      "n": 5
+     },
+     "residual_exposure_s": {
+      "mean": 15.107594776153565,
+      "min": 15.03568720817566,
+      "max": 15.174863338470459,
+      "n": 5
+     },
+     "classical_lifetime_s": {
+      "mean": 30.0804,
+      "min": 30.013,
+      "max": 30.142,
+      "n": 5
+     }
+    },
+    "weather.lab": {
+     "classical_open_at_upgrade": {
+      "mean": 1,
+      "min": 1,
+      "max": 1,
+      "n": 5
+     },
+     "classical_closed_within_1s_of_upgrade": {
+      "mean": 0.4,
+      "min": 0,
+      "max": 1,
+      "n": 5
+     },
+     "classical_used_after_upgrade": {
+      "mean": 1,
+      "min": 1,
+      "max": 1,
+      "n": 5
+     },
+     "requests_on_classical_after_upgrade": {
+      "mean": 6.4,
+      "min": 2,
+      "max": 10,
+      "n": 5
+     },
+     "new_conns_after_upgrade": {
+      "mean": 10.2,
+      "min": 7,
+      "max": 12,
+      "n": 5
+     },
+     "new_conns_after_upgrade_hybrid": {
+      "mean": 10.2,
+      "min": 7,
+      "max": 12,
+      "n": 5
+     },
+     "residual_exposure_s": {
+      "mean": 1.207183599472046,
+      "min": 0.24860453605651855,
+      "max": 1.9543101787567139,
+      "n": 5
+     },
+     "classical_lifetime_s": {
+      "mean": 2.2035833333333334,
+      "min": 0.423,
+      "max": 5.326,
+      "n": 36
+     }
+    }
+   },
+   "all": {
+    "executions": 4295,
+    "truth_exposed": 1122,
+    "exposed_tp": {
+     "configuration": 724,
+     "endpoint-scan": 746,
+     "AgentCBOM": 1122,
+     "B4b-tls-tracing": 1122
+    },
+    "exposed_pred": {
+     "configuration": 724,
+     "endpoint-scan": 747,
+     "AgentCBOM": 1122,
+     "B4b-tls-tracing": 1122
+    },
+    "false_ready": {
+     "configuration": 398,
+     "endpoint-scan": 376,
+     "AgentCBOM": 0
+    },
+    "false_pq_b4b": 0
+   }
+  },
+  "nodrain": {
+   "trials": 5,
+   "executions": 4292,
+   "affected": 2163,
+   "P1": {
+    "affected": 724,
+    "truth_exposed": 724,
+    "false_ready": {
+     "configuration": 0,
+     "endpoint-scan": 0,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    },
+    "missed_ready": {
+     "configuration": 0,
+     "endpoint-scan": 0,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    },
+    "agentcbom_exposed_tp": 724,
+    "agentcbom_exposed_fp": 0
+   },
+   "P3": {
+    "affected": 1439,
+    "truth_exposed": 771,
+    "false_ready": {
+     "configuration": 771,
+     "endpoint-scan": 748,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    },
+    "missed_ready": {
+     "configuration": 0,
+     "endpoint-scan": 0,
+     "B4b-tls-tracing": 0,
+     "AgentCBOM": 0
+    },
+    "agentcbom_exposed_tp": 771,
+    "agentcbom_exposed_fp": 0
+   },
+   "after_upgrade": {
+    "affected": {
+     "mean": 287.8,
+     "min": 287,
+     "max": 289,
+     "n": 5
+    },
+    "exposed": {
+     "mean": 154.2,
+     "min": 153,
+     "max": 155,
+     "n": 5
+    },
+    "exposure_ends_s": {
+     "mean": 29.90294532775879,
+     "min": 29.803195476531982,
+     "max": 29.97395944595337,
+     "n": 5
+    },
+    "agentcbom_confirms_s": {
+     "mean": 29.90294532775879,
+     "min": 29.803195476531982,
+     "max": 29.97395944595337,
+     "n": 5
+    },
+    "b4b_confirms_s": {
+     "mean": 29.90294532775879,
+     "min": 29.803195476531982,
+     "max": 29.97395944595337,
+     "n": 5
+    },
+    "endpoint_scan_ready_s": {
+     "mean": 0.4953639507293701,
+     "min": 0.4447016716003418,
+     "max": 0.5214231014251709,
+     "n": 5
+    },
+    "configuration_ready_s": {
+     "mean": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 5
+    },
+    "trial_end_s": {
+     "mean": 29.925102186203002,
+     "min": 29.883568286895752,
+     "max": 29.97395944595337,
+     "n": 5
+    },
+    "drain_s": null,
+    "verification_error_s": {
+     "mean": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 5
+    }
+   },
+   "hosts": {
+    "translate.internal": {
+     "classical_open_at_upgrade": {
+      "mean": 1,
+      "min": 1,
+      "max": 1,
+      "n": 5
+     },
+     "classical_closed_within_1s_of_upgrade": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "n": 5
+     },
+     "classical_used_after_upgrade": {
+      "mean": 1,
+      "min": 1,
+      "max": 1,
+      "n": 5
+     },
+     "requests_on_classical_after_upgrade": {
+      "mean": 144.8,
+      "min": 144,
+      "max": 145,
+      "n": 5
+     },
+     "new_conns_after_upgrade": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "n": 5
+     },
+     "new_conns_after_upgrade_hybrid": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "n": 5
+     },
+     "residual_exposure_s": {
+      "mean": 29.900008583068846,
+      "min": 29.800582885742188,
+      "max": 29.9718656539917,
+      "n": 5
+     },
+     "classical_lifetime_s": {
+      "mean": 45.425399999999996,
+      "min": 44.762,
+      "max": 47.635,
+      "n": 5
+     }
+    },
+    "weather.lab": {
+     "classical_open_at_upgrade": {
+      "mean": 1,
+      "min": 1,
+      "max": 1,
+      "n": 5
+     },
+     "classical_closed_within_1s_of_upgrade": {
+      "mean": 0,
+      "min": 0,
+      "max": 0,
+      "n": 5
+     },
+     "classical_used_after_upgrade": {
+      "mean": 1,
+      "min": 1,
+      "max": 1,
+      "n": 5
+     },
+     "requests_on_classical_after_upgrade": {
+      "mean": 9.6,
+      "min": 9,
+      "max": 11,
+      "n": 5
+     },
+     "new_conns_after_upgrade": {
+      "mean": 11.6,
+      "min": 10,
+      "max": 13,
+      "n": 5
+     },
+     "new_conns_after_upgrade_hybrid": {
+      "mean": 11.6,
+      "min": 10,
+      "max": 13,
+      "n": 5
+     },
+     "residual_exposure_s": {
+      "mean": 1.891918420791626,
+      "min": 1.716550588607788,
+      "max": 2.1961684226989746,
+      "n": 5
+     },
+     "classical_lifetime_s": {
+      "mean": 2.3543714285714286,
+      "min": 0.575,
+      "max": 9.204,
+      "n": 35
+     }
+    }
+   },
+   "all": {
+    "executions": 4292,
+    "truth_exposed": 1495,
+    "exposed_tp": {
+     "configuration": 724,
+     "endpoint-scan": 747,
+     "AgentCBOM": 1495,
+     "B4b-tls-tracing": 1495
+    },
+    "exposed_pred": {
+     "configuration": 724,
+     "endpoint-scan": 747,
+     "AgentCBOM": 1495,
+     "B4b-tls-tracing": 1495
+    },
+    "false_ready": {
+     "configuration": 771,
+     "endpoint-scan": 748,
+     "AgentCBOM": 0
+    },
+    "false_pq_b4b": 0
+   }
+  }
+ }
+}

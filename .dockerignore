@@ -1,0 +1,7 @@
+.venv314
+.venv315
+.venvnet
+results
+results-repro
+**/__pycache__
+.pytest_cache

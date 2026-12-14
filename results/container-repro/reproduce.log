@@ -1,0 +1,10 @@
+certificates written to /opt/agentcbom/testbed/certs
+using dumb terminal settings.
+.........................................ssss.                           [100%]
+42 passed, 4 skipped, 2 deselected in 4.42s
+=========================== short test summary info ============================
+FAILED tests/test_integration.py::test_agentcbom_against_oracle - assert 0.99...
+1 failed, 1 passed, 46 deselected in 8.77s
+18 configurations aggregated
+consumer: ok
+runs ok: 18
